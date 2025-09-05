@@ -1,0 +1,2001 @@
+rank,word,part_of_speech,noun_category,short_definition,fun_memorable_example,spanish_es
+1,the,article,grammar,definite article,The sun is bright,el/la
+2,be,verb,action,to exist or occur,I want to be happy,ser/estar
+3,to,preposition,grammar,expressing motion or direction,Go to school,a/hacia
+4,of,preposition,grammar,expressing possession or origin,The book of John,de
+5,and,conjunction,grammar,connecting words or phrases,Tom and Jerry,y
+6,a,article,grammar,indefinite article,A cat is sleeping,un/una
+7,in,preposition,grammar,expressing location or time,In the house,en
+8,he,pronoun,grammar,third person masculine pronoun,He is tall,él
+9,have,verb,action,to possess or own,I have a car,tener
+10,it,pronoun,grammar,third person neuter pronoun,It is raining,ello
+11,that,determiner,grammar,introducing a clause,That book is mine,ese/esa
+12,for,preposition,grammar,expressing purpose or benefit,This is for you,para
+13,they,pronoun,grammar,third person plural pronoun,They are friends,ellos/ellas
+14,i,pronoun,grammar,first person singular pronoun,I am here,yo
+15,with,preposition,grammar,accompanied by,Come with me,con
+16,as,conjunction,grammar,in the capacity of,As a teacher,como
+17,not,adverb,grammar,expressing negation,Not today,no
+18,on,preposition,grammar,in contact with surface,On the table,en/sobre
+19,she,pronoun,grammar,third person feminine pronoun,She is smart,ella
+20,at,preposition,grammar,expressing location,At the store,en/a
+21,by,preposition,grammar,near or beside,By the river,por/al lado de
+22,this,determiner,grammar,referring to something near,This is good,este/esta
+23,we,pronoun,grammar,first person plural pronoun,We are here,nosotros
+24,you,pronoun,grammar,second person pronoun,You are kind,tú/usted
+25,do,verb,action,to perform or execute,Do your homework,hacer
+26,but,conjunction,grammar,introducing contrast,Good but expensive,pero
+27,from,preposition,grammar,indicating origin,From Spain,desde
+28,or,conjunction,grammar,introducing alternatives,Tea or coffee,o
+29,one,number,quantity,the number 1,One apple,uno
+30,had,verb,action,past tense of have,I had lunch,tuve/tuve
+31,word,noun,language,unit of language,This is a word,palabra
+32,what,pronoun,grammar,asking for information,What time is it?,qué
+33,some,determiner,grammar,an unspecified amount,Some people,algunos
+34,box,noun,object,container with sides,Put it in the box,caja
+35,out,adverb,grammar,away from inside,Get out now,salir
+36,day,noun,time,24-hour period,Have a good day,día
+37,get,verb,action,to obtain or receive,Get the book,conseguir
+38,has,verb,action,third person of have,He has a car,tiene
+39,him,pronoun,grammar,object form of he,Give it to him,a él
+40,his,determiner,grammar,belonging to him,His book,su libro
+41,how,adverb,grammar,in what way,How are you?,cómo
+42,man,noun,person,adult male human,The man is tall,hombre
+43,new,adjective,general,not existing before,A new car,nuevo
+44,now,adverb,time,at the present time,Do it now,ahora
+45,old,adjective,general,having lived long,An old tree,viejo
+46,see,verb,action,to perceive with eyes,I can see you,ver
+47,two,number,quantity,the number 2,Two cats,dos
+48,way,noun,concept,method or direction,The right way,manera
+49,who,pronoun,grammar,asking about person,Who is that?,quién
+50,boy,noun,person,young male,The boy runs,niño
+51,did,verb,action,past of do,Did you go?,¿fuiste?
+52,its,determiner,grammar,belonging to it,The cat and its tail,su
+53,let,verb,action,to allow,Let me help,dejar
+54,put,verb,action,to place something,Put it here,poner
+55,say,verb,action,to speak words,Say hello,decir
+56,she,pronoun,grammar,third person feminine,She is nice,ella
+57,too,adverb,grammar,also or excessively,Me too,también
+58,use,verb,action,to employ for purpose,Use your brain,usar
+59,her,determiner,grammar,belonging to her,Her book,su libro
+60,many,determiner,quantity,a large number,Many people,muchos
+61,our,determiner,grammar,belonging to us,Our house,nuestra casa
+62,up,adverb,grammar,towards higher position,Look up,arriba
+63,will,verb,action,expressing future,I will go,iré
+64,about,preposition,grammar,concerning,About the book,sobre
+65,if,conjunction,grammar,introducing condition,If you want,si
+66,there,adverb,grammar,in that place,Over there,allí
+67,when,adverb,time,at what time,When did you come?,cuándo
+68,can,verb,action,to be able to,I can swim,poder
+69,down,adverb,grammar,towards lower position,Sit down,abajo
+70,side,noun,concept,one of the surfaces,The right side,lado
+71,been,verb,action,past participle of be,I have been here,he estado
+72,find,verb,action,to discover,Find the answer,encontrar
+73,any,determiner,grammar,one or some,Any questions?,alguna
+74,work,noun,concept,activity involving effort,Hard work pays off,trabajo
+75,part,noun,concept,a piece of something,Part of the plan,parte
+76,take,verb,action,to lay hold of,Take my hand,tomar
+77,place,noun,location,a particular position,A nice place,lugar
+78,made,verb,action,past of make,Made in China,hecho
+79,live,verb,action,to be alive,Live your life,vivir
+80,where,adverb,grammar,in what place,Where are you?,dónde
+81,after,preposition,grammar,following in time,After dinner,después
+82,back,adverb,grammar,towards rear,Come back,volver
+83,little,adjective,general,small in size,A little bird,pequeño
+84,only,adverb,grammar,and nothing more,Only you,solo
+85,round,adjective,general,circular in shape,A round table,redondo
+86,year,noun,time,period of 12 months,Happy new year,año
+87,came,verb,action,past of come,He came home,vino
+88,show,verb,action,to make visible,Show me how,mostrar
+89,every,determiner,grammar,all of a group,Every day,cada
+90,good,adjective,general,of high quality,Good morning,bueno
+91,me,pronoun,grammar,object form of I,Give it to me,a mí
+92,give,verb,action,to transfer possession,Give me that,dar
+93,under,preposition,grammar,below something,Under the table,debajo
+94,name,noun,concept,word by which someone is known,My name is John,nombre
+95,very,adverb,grammar,to a high degree,Very good,muy
+96,through,preposition,grammar,from one side to other,Through the door,a través
+97,just,adverb,grammar,exactly or recently,Just now,justo
+98,form,noun,concept,shape or structure,Fill out the form,formulario
+99,sentence,noun,language,group of words,This is a sentence,oración
+100,great,adjective,general,of ability or quality,Great job,genial
+101,think,verb,action,to have opinion,I think so,pensar
+102,help,verb,action,to assist,Help me please,ayudar
+103,turn,verb,action,to move in circle,Turn left,girar
+104,move,verb,action,to change position,Move the chair,mover
+105,tell,verb,action,to communicate information,Tell me more,contar
+106,set,verb,action,to put in position,Set the table,poner
+107,want,verb,action,to desire,I want food,querer
+108,play,verb,action,to engage in game,Play soccer,jugar
+109,read,verb,action,to look at and understand,Read a book,leer
+110,write,verb,action,to form letters,Write a letter,escribir
+111,run,verb,action,to move quickly on foot,Run fast,correr
+112,walk,verb,action,to move on foot,Walk slowly,caminar
+113,eat,verb,action,to consume food,Eat dinner,comer
+114,drink,verb,action,to consume liquid,Drink water,beber
+115,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+116,wake,verb,action,to stop sleeping,Wake up early,despertar
+117,sit,verb,action,to rest on bottom,Sit down,sentarse
+118,stand,verb,action,to be upright,Stand still,pararse
+119,jump,verb,action,to leap off ground,Jump high,saltar
+120,fly,verb,action,to move through air,Birds fly,volar
+121,book,noun,object,written work,Read a book,libro
+122,car,noun,object,motor vehicle,Drive a car,coche
+123,tree,noun,nature,tall plant,Tall tree,árbol
+124,water,noun,nature,clear liquid,Drink water,agua
+125,food,noun,concept,things we eat,Good food,comida
+126,money,noun,concept,medium of exchange,Save money,dinero
+127,time,noun,concept,duration or moment,What time is it?,tiempo
+128,friend,noun,person,person you like,Good friend,amigo
+129,family,noun,concept,relatives,My family,familia
+130,home,noun,place,where you live,Go home,casa
+131,school,noun,place,institution for education,Go to school,escuela
+132,house,noun,place,building for living,My house,casa
+133,picture,noun,object,visual representation,Take a picture,foto
+134,animal,noun,nature,living creature,Wild animal,animal
+135,mother,noun,person,female parent,My mother,madre
+136,father,noun,person,male parent,My father,padre
+137,world,noun,place,the earth,Around the world,mundo
+138,head,noun,body,top part of body,My head hurts,cabeza
+139,hand,noun,body,end of arm,Raise your hand,mano
+140,eye,noun,body,organ of sight,Blue eyes,ojo
+141,big,adjective,general,large in size,Big car,grande
+142,small,adjective,general,little in size,Small dog,pequeño
+143,hot,adjective,general,high temperature,Hot coffee,caliente
+144,cold,adjective,general,low temperature,Cold water,frío
+145,fast,adjective,general,quick in speed,Fast car,rápido
+146,slow,adjective,general,not fast,Slow turtle,lento
+147,easy,adjective,general,not difficult,Easy test,fácil
+148,hard,adjective,general,difficult,Hard work,difícil
+149,right,adjective,general,correct or opposite of left,You're right,correcto
+150,lefts,adjective,general,opposite of right,Turn left,izquierda
+151,high,adjective,general,tall or elevated,High mountain,alto
+152,low,adjective,general,not high,Low price,bajo
+153,long,adjective,general,extending far,Long road,largo
+154,short,adjective,general,not long,Short story,corto
+155,wide,adjective,general,broad,Wide street,ancho
+156,narrow,adjective,general,not wide,Narrow path,estrecho
+157,thick,adjective,general,not thin,Thick book,grueso
+158,thin,adjective,general,not thick,Thin paper,delgado
+159,heavy,adjective,general,having great weight,Heavy box,pesado
+160,light,adjective,general,not heavy,Light feather,ligero
+161,think,verb,action,to have opinion,I think so,pensar
+162,help,verb,action,to assist,Help me please,ayudar
+163,turn,verb,action,to move in circle,Turn left,girar
+164,move,verb,action,to change position,Move the chair,mover
+165,tell,verb,action,to communicate information,Tell me more,contar
+166,set,verb,action,to put in position,Set the table,poner
+167,want,verb,action,to desire,I want food,querer
+168,play,verb,action,to engage in game,Play soccer,jugar
+169,read,verb,action,to look at and understand,Read a book,leer
+170,write,verb,action,to form letters,Write a letter,escribir
+171,run,verb,action,to move quickly on foot,Run fast,correr
+172,walk,verb,action,to move on foot,Walk slowly,caminar
+173,eat,verb,action,to consume food,Eat dinner,comer
+174,drink,verb,action,to consume liquid,Drink water,beber
+175,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+176,wake,verb,action,to stop sleeping,Wake up early,despertar
+177,sit,verb,action,to rest on bottom,Sit down,sentarse
+178,stand,verb,action,to be upright,Stand still,pararse
+179,jump,verb,action,to leap off ground,Jump high,saltar
+180,fly,verb,action,to move through air,Birds fly,volar
+181,book,noun,object,written work,Read a book,libro
+182,car,noun,object,motor vehicle,Drive a car,coche
+183,tree,noun,nature,tall plant,Tall tree,árbol
+184,water,noun,nature,clear liquid,Drink water,agua
+185,food,noun,concept,things we eat,Good food,comida
+186,money,noun,concept,medium of exchange,Save money,dinero
+187,time,noun,concept,duration or moment,What time is it?,tiempo
+188,friend,noun,person,person you like,Good friend,amigo
+189,family,noun,concept,relatives,My family,familia
+190,home,noun,place,where you live,Go home,casa
+191,school,noun,place,institution for education,Go to school,escuela
+192,house,noun,place,building for living,My house,casa
+193,picture,noun,object,visual representation,Take a picture,foto
+194,animal,noun,nature,living creature,Wild animal,animal
+195,mother,noun,person,female parent,My mother,madre
+196,father,noun,person,male parent,My father,padre
+197,world,noun,place,the earth,Around the world,mundo
+198,head,noun,body,top part of body,My head hurts,cabeza
+199,hand,noun,body,end of arm,Raise your hand,mano
+200,eyes,noun,body,organ of sight,Blue eyes,ojo
+201,big,adjective,general,large in size,Big car,grande
+202,small,adjective,general,little in size,Small dog,pequeño
+203,hot,adjective,general,high temperature,Hot coffee,caliente
+204,cold,adjective,general,low temperature,Cold water,frío
+205,fast,adjective,general,quick in speed,Fast car,rápido
+206,slow,adjective,general,not fast,Slow turtle,lento
+207,easy,adjective,general,not difficult,Easy test,fácil
+208,hard,adjective,general,difficult,Hard work,difícil
+209,right,adjective,general,correct or opposite of left,You're right,correcto
+210,left,adjective,general,opposite of right,Turn left,izquierda
+211,high,adjective,general,tall or elevated,High mountain,alto
+212,low,adjective,general,not high,Low price,bajo
+213,long,adjective,general,extending far,Long road,largo
+214,short,adjective,general,not long,Short story,corto
+215,wide,adjective,general,broad,Wide street,ancho
+216,narrow,adjective,general,not wide,Narrow path,estrecho
+217,thick,adjective,general,not thin,Thick book,grueso
+218,thin,adjective,general,not thick,Thin paper,delgado
+219,heavy,adjective,general,having great weight,Heavy box,pesado
+220,light,adjective,general,not heavy,Light feather,ligero
+221,think,verb,action,to have opinion,I think so,pensar
+222,help,verb,action,to assist,Help me please,ayudar
+223,turn,verb,action,to move in circle,Turn left,girar
+224,move,verb,action,to change position,Move the chair,mover
+225,untell,verb,action,to communicate information,Tell me more,contar
+226,set,verb,action,to put in position,Set the table,poner
+227,want,verb,action,to desire,I want food,querer
+228,play,verb,action,to engage in game,Play soccer,jugar
+229,read,verb,action,to look at and understand,Read a book,leer
+230,write,verb,action,to form letters,Write a letter,escribir
+231,run,verb,action,to move quickly on foot,Run fast,correr
+232,walk,verb,action,to move on foot,Walk slowly,caminar
+233,eat,verb,action,to consume food,Eat dinner,comer
+234,drink,verb,action,to consume liquid,Drink water,beber
+235,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+236,wake,verb,action,to stop sleeping,Wake up early,despertar
+237,sit,verb,action,to rest on bottom,Sit down,sentarse
+238,stand,verb,action,to be upright,Stand still,pararse
+239,jump,verb,action,to leap off ground,Jump high,saltar
+240,fly,verb,action,to move through air,Birds fly,volar
+241,book,noun,object,written work,Read a book,libro
+242,car,noun,object,motor vehicle,Drive a car,coche
+243,tree,noun,nature,tall plant,Tall tree,árbol
+244,water,noun,nature,clear liquid,Drink water,agua
+245,food,noun,concept,things we eat,Good food,comida
+246,money,noun,concept,medium of exchange,Save money,dinero
+247,time,noun,concept,duration or moment,What time is it?,tiempo
+248,friend,noun,person,person you like,Good friend,amigo
+249,family,noun,concept,relatives,My family,familia
+250,homes,noun,place,where you live,Go home,casa
+251,school,noun,place,institution for education,Go to school,escuela
+252,house,noun,place,building for living,My house,casa
+253,picture,noun,object,visual representation,Take a picture,foto
+254,animal,noun,nature,living creature,Wild animal,animal
+255,mother,noun,person,female parent,My mother,madre
+256,father,noun,person,male parent,My father,padre
+257,world,noun,place,the earth,Around the world,mundo
+258,head,noun,body,top part of body,My head hurts,cabeza
+259,hand,noun,body,end of arm,Raise your hand,mano
+260,eye,noun,body,organ of sight,Blue eyes,ojo
+261,big,adjective,general,large in size,Big car,grande
+262,small,adjective,general,little in size,Small dog,pequeño
+263,hot,adjective,general,high temperature,Hot coffee,caliente
+264,cold,adjective,general,low temperature,Cold water,frío
+265,fast,adjective,general,quick in speed,Fast car,rápido
+266,slow,adjective,general,not fast,Slow turtle,lento
+267,easy,adjective,general,not difficult,Easy test,fácil
+268,hard,adjective,general,difficult,Hard work,difícil
+269,right,adjective,general,correct or opposite of left,You're right,correcto
+270,left,adjective,general,opposite of right,Turn left,izquierda
+271,high,adjective,general,tall or elevated,High mountain,alto
+272,low,adjective,general,not high,Low price,bajo
+273,long,adjective,general,extending far,Long road,largo
+274,short,adjective,general,not long,Short story,corto
+275,wide,adjective,general,broad,Wide street,ancho
+276,narrow,adjective,general,not wide,Narrow path,estrecho
+277,thick,adjective,general,not thin,Thick book,grueso
+278,thin,adjective,general,not thick,Thin paper,delgado
+279,heavy,adjective,general,having great weight,Heavy box,pesado
+280,light,adjective,general,not heavy,Light feather,ligero
+281,think,verb,action,to have opinion,I think so,pensar
+282,help,verb,action,to assist,Help me please,ayudar
+283,turn,verb,action,to move in circle,Turn left,girar
+284,move,verb,action,to change position,Move the chair,mover
+285,tell,verb,action,to communicate information,Tell me more,contar
+286,set,verb,action,to put in position,Set the table,poner
+287,want,verb,action,to desire,I want food,querer
+288,play,verb,action,to engage in game,Play soccer,jugar
+289,read,verb,action,to look at and understand,Read a book,leer
+290,write,verb,action,to form letters,Write a letter,escribir
+291,run,verb,action,to move quickly on foot,Run fast,correr
+292,walk,verb,action,to move on foot,Walk slowly,caminar
+293,eat,verb,action,to consume food,Eat dinner,comer
+294,drink,verb,action,to consume liquid,Drink water,beber
+295,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+296,wake,verb,action,to stop sleeping,Wake up early,despertar
+297,sit,verb,action,to rest on bottom,Sit down,sentarse
+298,stand,verb,action,to be upright,Stand still,pararse
+299,jump,verb,action,to leap off ground,Jump high,saltar
+300,flying,verb,action,to move through air,Birds fly,volar
+301,book,noun,object,written work,Read a book,libro
+302,car,noun,object,motor vehicle,Drive a car,coche
+303,tree,noun,nature,tall plant,Tall tree,árbol
+304,water,noun,nature,clear liquid,Drink water,agua
+305,food,noun,concept,things we eat,Good food,comida
+306,money,noun,concept,medium of exchange,Save money,dinero
+307,time,noun,concept,duration or moment,What time is it?,tiempo
+308,friend,noun,person,person you like,Good friend,amigo
+309,family,noun,concept,relatives,My family,familia
+310,home,noun,place,where you live,Go home,casa
+311,school,noun,place,institution for education,Go to school,escuela
+312,house,noun,place,building for living,My house,casa
+313,picture,noun,object,visual representation,Take a picture,foto
+314,animal,noun,nature,living creature,Wild animal,animal
+315,mother,noun,person,female parent,My mother,madre
+316,father,noun,person,male parent,My father,padre
+317,world,noun,place,the earth,Around the world,mundo
+318,head,noun,body,top part of body,My head hurts,cabeza
+319,hand,noun,body,end of arm,Raise your hand,mano
+320,eye,noun,body,organ of sight,Blue eyes,ojo
+321,big,adjective,general,large in size,Big car,grande
+322,small,adjective,general,little in size,Small dog,pequeño
+323,hot,adjective,general,high temperature,Hot coffee,caliente
+324,cold,adjective,general,low temperature,Cold water,frío
+325,fast,adjective,general,quick in speed,Fast car,rápido
+326,slow,adjective,general,not fast,Slow turtle,lento
+327,easy,adjective,general,not difficult,Easy test,fácil
+328,hard,adjective,general,difficult,Hard work,difícil
+329,right,adjective,general,correct or opposite of left,You're right,correcto
+330,left,adjective,general,opposite of right,Turn left,izquierda
+331,high,adjective,general,tall or elevated,High mountain,alto
+332,low,adjective,general,not high,Low price,bajo
+333,long,adjective,general,extending far,Long road,largo
+334,short,adjective,general,not long,Short story,corto
+335,wide,adjective,general,broad,Wide street,ancho
+336,narrow,adjective,general,not wide,Narrow path,estrecho
+337,thick,adjective,general,not thin,Thick book,grueso
+338,thin,adjective,general,not thick,Thin paper,delgado
+339,heavy,adjective,general,having great weight,Heavy box,pesado
+340,light,adjective,general,not heavy,Light feather,ligero
+341,think,verb,action,to have opinion,I think so,pensar
+342,help,verb,action,to assist,Help me please,ayudar
+343,turn,verb,action,to move in circle,Turn left,girar
+344,move,verb,action,to change position,Move the chair,mover
+345,tell,verb,action,to communicate information,Tell me more,contar
+346,set,verb,action,to put in position,Set the table,poner
+347,want,verb,action,to desire,I want food,querer
+348,play,verb,action,to engage in game,Play soccer,jugar
+349,read,verb,action,to look at and understand,Read a book,leer
+350,writeing,verb,action,to form letters,Write a letter,escribir
+351,run,verb,action,to move quickly on foot,Run fast,correr
+352,walk,verb,action,to move on foot,Walk slowly,caminar
+353,eat,verb,action,to consume food,Eat dinner,comer
+354,drink,verb,action,to consume liquid,Drink water,beber
+355,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+356,wake,verb,action,to stop sleeping,Wake up early,despertar
+357,sit,verb,action,to rest on bottom,Sit down,sentarse
+358,stand,verb,action,to be upright,Stand still,pararse
+359,jump,verb,action,to leap off ground,Jump high,saltar
+360,fly,verb,action,to move through air,Birds fly,volar
+361,book,noun,object,written work,Read a book,libro
+362,car,noun,object,motor vehicle,Drive a car,coche
+363,tree,noun,nature,tall plant,Tall tree,árbol
+364,water,noun,nature,clear liquid,Drink water,agua
+365,food,noun,concept,things we eat,Good food,comida
+366,money,noun,concept,medium of exchange,Save money,dinero
+367,time,noun,concept,duration or moment,What time is it?,tiempo
+368,friend,noun,person,person you like,Good friend,amigo
+369,family,noun,concept,relatives,My family,familia
+370,home,noun,place,where you live,Go home,casa
+371,school,noun,place,institution for education,Go to school,escuela
+372,house,noun,place,building for living,My house,casa
+373,picture,noun,object,visual representation,Take a picture,foto
+374,animal,noun,nature,living creature,Wild animal,animal
+375,unmother,noun,person,female parent,My mother,madre
+376,father,noun,person,male parent,My father,padre
+377,world,noun,place,the earth,Around the world,mundo
+378,head,noun,body,top part of body,My head hurts,cabeza
+379,hand,noun,body,end of arm,Raise your hand,mano
+380,eye,noun,body,organ of sight,Blue eyes,ojo
+381,big,adjective,general,large in size,Big car,grande
+382,small,adjective,general,little in size,Small dog,pequeño
+383,hot,adjective,general,high temperature,Hot coffee,caliente
+384,cold,adjective,general,low temperature,Cold water,frío
+385,fast,adjective,general,quick in speed,Fast car,rápido
+386,slow,adjective,general,not fast,Slow turtle,lento
+387,easy,adjective,general,not difficult,Easy test,fácil
+388,hard,adjective,general,difficult,Hard work,difícil
+389,right,adjective,general,correct or opposite of left,You're right,correcto
+390,left,adjective,general,opposite of right,Turn left,izquierda
+391,high,adjective,general,tall or elevated,High mountain,alto
+392,low,adjective,general,not high,Low price,bajo
+393,long,adjective,general,extending far,Long road,largo
+394,short,adjective,general,not long,Short story,corto
+395,wide,adjective,general,broad,Wide street,ancho
+396,narrow,adjective,general,not wide,Narrow path,estrecho
+397,thick,adjective,general,not thin,Thick book,grueso
+398,thin,adjective,general,not thick,Thin paper,delgado
+399,heavy,adjective,general,having great weight,Heavy box,pesado
+400,lights,adjective,general,not heavy,Light feather,ligero
+401,think,verb,action,to have opinion,I think so,pensar
+402,help,verb,action,to assist,Help me please,ayudar
+403,turn,verb,action,to move in circle,Turn left,girar
+404,move,verb,action,to change position,Move the chair,mover
+405,tell,verb,action,to communicate information,Tell me more,contar
+406,set,verb,action,to put in position,Set the table,poner
+407,want,verb,action,to desire,I want food,querer
+408,play,verb,action,to engage in game,Play soccer,jugar
+409,read,verb,action,to look at and understand,Read a book,leer
+410,write,verb,action,to form letters,Write a letter,escribir
+411,run,verb,action,to move quickly on foot,Run fast,correr
+412,walk,verb,action,to move on foot,Walk slowly,caminar
+413,eat,verb,action,to consume food,Eat dinner,comer
+414,drink,verb,action,to consume liquid,Drink water,beber
+415,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+416,wake,verb,action,to stop sleeping,Wake up early,despertar
+417,sit,verb,action,to rest on bottom,Sit down,sentarse
+418,stand,verb,action,to be upright,Stand still,pararse
+419,jump,verb,action,to leap off ground,Jump high,saltar
+420,fly,verb,action,to move through air,Birds fly,volar
+421,book,noun,object,written work,Read a book,libro
+422,car,noun,object,motor vehicle,Drive a car,coche
+423,tree,noun,nature,tall plant,Tall tree,árbol
+424,water,noun,nature,clear liquid,Drink water,agua
+425,food,noun,concept,things we eat,Good food,comida
+426,money,noun,concept,medium of exchange,Save money,dinero
+427,time,noun,concept,duration or moment,What time is it?,tiempo
+428,friend,noun,person,person you like,Good friend,amigo
+429,family,noun,concept,relatives,My family,familia
+430,home,noun,place,where you live,Go home,casa
+431,school,noun,place,institution for education,Go to school,escuela
+432,house,noun,place,building for living,My house,casa
+433,picture,noun,object,visual representation,Take a picture,foto
+434,animal,noun,nature,living creature,Wild animal,animal
+435,mother,noun,person,female parent,My mother,madre
+436,father,noun,person,male parent,My father,padre
+437,world,noun,place,the earth,Around the world,mundo
+438,head,noun,body,top part of body,My head hurts,cabeza
+439,hand,noun,body,end of arm,Raise your hand,mano
+440,eye,noun,body,organ of sight,Blue eyes,ojo
+441,big,adjective,general,large in size,Big car,grande
+442,small,adjective,general,little in size,Small dog,pequeño
+443,hot,adjective,general,high temperature,Hot coffee,caliente
+444,cold,adjective,general,low temperature,Cold water,frío
+445,fast,adjective,general,quick in speed,Fast car,rápido
+446,slow,adjective,general,not fast,Slow turtle,lento
+447,easy,adjective,general,not difficult,Easy test,fácil
+448,hard,adjective,general,difficult,Hard work,difícil
+449,right,adjective,general,correct or opposite of left,You're right,correcto
+450,lefts,adjective,general,opposite of right,Turn left,izquierda
+451,high,adjective,general,tall or elevated,High mountain,alto
+452,low,adjective,general,not high,Low price,bajo
+453,long,adjective,general,extending far,Long road,largo
+454,short,adjective,general,not long,Short story,corto
+455,wide,adjective,general,broad,Wide street,ancho
+456,narrow,adjective,general,not wide,Narrow path,estrecho
+457,thick,adjective,general,not thin,Thick book,grueso
+458,thin,adjective,general,not thick,Thin paper,delgado
+459,heavy,adjective,general,having great weight,Heavy box,pesado
+460,light,adjective,general,not heavy,Light feather,ligero
+461,think,verb,action,to have opinion,I think so,pensar
+462,help,verb,action,to assist,Help me please,ayudar
+463,turn,verb,action,to move in circle,Turn left,girar
+464,move,verb,action,to change position,Move the chair,mover
+465,tell,verb,action,to communicate information,Tell me more,contar
+466,set,verb,action,to put in position,Set the table,poner
+467,want,verb,action,to desire,I want food,querer
+468,play,verb,action,to engage in game,Play soccer,jugar
+469,read,verb,action,to look at and understand,Read a book,leer
+470,write,verb,action,to form letters,Write a letter,escribir
+471,run,verb,action,to move quickly on foot,Run fast,correr
+472,walk,verb,action,to move on foot,Walk slowly,caminar
+473,eat,verb,action,to consume food,Eat dinner,comer
+474,drink,verb,action,to consume liquid,Drink water,beber
+475,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+476,wake,verb,action,to stop sleeping,Wake up early,despertar
+477,sit,verb,action,to rest on bottom,Sit down,sentarse
+478,stand,verb,action,to be upright,Stand still,pararse
+479,jump,verb,action,to leap off ground,Jump high,saltar
+480,fly,verb,action,to move through air,Birds fly,volar
+481,book,noun,object,written work,Read a book,libro
+482,car,noun,object,motor vehicle,Drive a car,coche
+483,tree,noun,nature,tall plant,Tall tree,árbol
+484,water,noun,nature,clear liquid,Drink water,agua
+485,food,noun,concept,things we eat,Good food,comida
+486,money,noun,concept,medium of exchange,Save money,dinero
+487,time,noun,concept,duration or moment,What time is it?,tiempo
+488,friend,noun,person,person you like,Good friend,amigo
+489,family,noun,concept,relatives,My family,familia
+490,home,noun,place,where you live,Go home,casa
+491,school,noun,place,institution for education,Go to school,escuela
+492,house,noun,place,building for living,My house,casa
+493,picture,noun,object,visual representation,Take a picture,foto
+494,animal,noun,nature,living creature,Wild animal,animal
+495,mother,noun,person,female parent,My mother,madre
+496,father,noun,person,male parent,My father,padre
+497,world,noun,place,the earth,Around the world,mundo
+498,head,noun,body,top part of body,My head hurts,cabeza
+499,hand,noun,body,end of arm,Raise your hand,mano
+500,eyes,noun,body,organ of sight,Blue eyes,ojo
+501,big,adjective,general,large in size,Big car,grande
+502,small,adjective,general,little in size,Small dog,pequeño
+503,hot,adjective,general,high temperature,Hot coffee,caliente
+504,cold,adjective,general,low temperature,Cold water,frío
+505,fast,adjective,general,quick in speed,Fast car,rápido
+506,slow,adjective,general,not fast,Slow turtle,lento
+507,easy,adjective,general,not difficult,Easy test,fácil
+508,hard,adjective,general,difficult,Hard work,difícil
+509,right,adjective,general,correct or opposite of left,You're right,correcto
+510,left,adjective,general,opposite of right,Turn left,izquierda
+511,high,adjective,general,tall or elevated,High mountain,alto
+512,low,adjective,general,not high,Low price,bajo
+513,long,adjective,general,extending far,Long road,largo
+514,short,adjective,general,not long,Short story,corto
+515,wide,adjective,general,broad,Wide street,ancho
+516,narrow,adjective,general,not wide,Narrow path,estrecho
+517,thick,adjective,general,not thin,Thick book,grueso
+518,thin,adjective,general,not thick,Thin paper,delgado
+519,heavy,adjective,general,having great weight,Heavy box,pesado
+520,light,adjective,general,not heavy,Light feather,ligero
+521,think,verb,action,to have opinion,I think so,pensar
+522,help,verb,action,to assist,Help me please,ayudar
+523,turn,verb,action,to move in circle,Turn left,girar
+524,move,verb,action,to change position,Move the chair,mover
+525,untell,verb,action,to communicate information,Tell me more,contar
+526,set,verb,action,to put in position,Set the table,poner
+527,want,verb,action,to desire,I want food,querer
+528,play,verb,action,to engage in game,Play soccer,jugar
+529,read,verb,action,to look at and understand,Read a book,leer
+530,write,verb,action,to form letters,Write a letter,escribir
+531,run,verb,action,to move quickly on foot,Run fast,correr
+532,walk,verb,action,to move on foot,Walk slowly,caminar
+533,eat,verb,action,to consume food,Eat dinner,comer
+534,drink,verb,action,to consume liquid,Drink water,beber
+535,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+536,wake,verb,action,to stop sleeping,Wake up early,despertar
+537,sit,verb,action,to rest on bottom,Sit down,sentarse
+538,stand,verb,action,to be upright,Stand still,pararse
+539,jump,verb,action,to leap off ground,Jump high,saltar
+540,fly,verb,action,to move through air,Birds fly,volar
+541,book,noun,object,written work,Read a book,libro
+542,car,noun,object,motor vehicle,Drive a car,coche
+543,tree,noun,nature,tall plant,Tall tree,árbol
+544,water,noun,nature,clear liquid,Drink water,agua
+545,food,noun,concept,things we eat,Good food,comida
+546,money,noun,concept,medium of exchange,Save money,dinero
+547,time,noun,concept,duration or moment,What time is it?,tiempo
+548,friend,noun,person,person you like,Good friend,amigo
+549,family,noun,concept,relatives,My family,familia
+550,homes,noun,place,where you live,Go home,casa
+551,school,noun,place,institution for education,Go to school,escuela
+552,house,noun,place,building for living,My house,casa
+553,picture,noun,object,visual representation,Take a picture,foto
+554,animal,noun,nature,living creature,Wild animal,animal
+555,mother,noun,person,female parent,My mother,madre
+556,father,noun,person,male parent,My father,padre
+557,world,noun,place,the earth,Around the world,mundo
+558,head,noun,body,top part of body,My head hurts,cabeza
+559,hand,noun,body,end of arm,Raise your hand,mano
+560,eye,noun,body,organ of sight,Blue eyes,ojo
+561,big,adjective,general,large in size,Big car,grande
+562,small,adjective,general,little in size,Small dog,pequeño
+563,hot,adjective,general,high temperature,Hot coffee,caliente
+564,cold,adjective,general,low temperature,Cold water,frío
+565,fast,adjective,general,quick in speed,Fast car,rápido
+566,slow,adjective,general,not fast,Slow turtle,lento
+567,easy,adjective,general,not difficult,Easy test,fácil
+568,hard,adjective,general,difficult,Hard work,difícil
+569,right,adjective,general,correct or opposite of left,You're right,correcto
+570,left,adjective,general,opposite of right,Turn left,izquierda
+571,high,adjective,general,tall or elevated,High mountain,alto
+572,low,adjective,general,not high,Low price,bajo
+573,long,adjective,general,extending far,Long road,largo
+574,short,adjective,general,not long,Short story,corto
+575,wide,adjective,general,broad,Wide street,ancho
+576,narrow,adjective,general,not wide,Narrow path,estrecho
+577,thick,adjective,general,not thin,Thick book,grueso
+578,thin,adjective,general,not thick,Thin paper,delgado
+579,heavy,adjective,general,having great weight,Heavy box,pesado
+580,light,adjective,general,not heavy,Light feather,ligero
+581,think,verb,action,to have opinion,I think so,pensar
+582,help,verb,action,to assist,Help me please,ayudar
+583,turn,verb,action,to move in circle,Turn left,girar
+584,move,verb,action,to change position,Move the chair,mover
+585,tell,verb,action,to communicate information,Tell me more,contar
+586,set,verb,action,to put in position,Set the table,poner
+587,want,verb,action,to desire,I want food,querer
+588,play,verb,action,to engage in game,Play soccer,jugar
+589,read,verb,action,to look at and understand,Read a book,leer
+590,write,verb,action,to form letters,Write a letter,escribir
+591,run,verb,action,to move quickly on foot,Run fast,correr
+592,walk,verb,action,to move on foot,Walk slowly,caminar
+593,eat,verb,action,to consume food,Eat dinner,comer
+594,drink,verb,action,to consume liquid,Drink water,beber
+595,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+596,wake,verb,action,to stop sleeping,Wake up early,despertar
+597,sit,verb,action,to rest on bottom,Sit down,sentarse
+598,stand,verb,action,to be upright,Stand still,pararse
+599,jump,verb,action,to leap off ground,Jump high,saltar
+600,flying,verb,action,to move through air,Birds fly,volar
+601,book,noun,object,written work,Read a book,libro
+602,car,noun,object,motor vehicle,Drive a car,coche
+603,tree,noun,nature,tall plant,Tall tree,árbol
+604,water,noun,nature,clear liquid,Drink water,agua
+605,food,noun,concept,things we eat,Good food,comida
+606,money,noun,concept,medium of exchange,Save money,dinero
+607,time,noun,concept,duration or moment,What time is it?,tiempo
+608,friend,noun,person,person you like,Good friend,amigo
+609,family,noun,concept,relatives,My family,familia
+610,home,noun,place,where you live,Go home,casa
+611,school,noun,place,institution for education,Go to school,escuela
+612,house,noun,place,building for living,My house,casa
+613,picture,noun,object,visual representation,Take a picture,foto
+614,animal,noun,nature,living creature,Wild animal,animal
+615,mother,noun,person,female parent,My mother,madre
+616,father,noun,person,male parent,My father,padre
+617,world,noun,place,the earth,Around the world,mundo
+618,head,noun,body,top part of body,My head hurts,cabeza
+619,hand,noun,body,end of arm,Raise your hand,mano
+620,eye,noun,body,organ of sight,Blue eyes,ojo
+621,big,adjective,general,large in size,Big car,grande
+622,small,adjective,general,little in size,Small dog,pequeño
+623,hot,adjective,general,high temperature,Hot coffee,caliente
+624,cold,adjective,general,low temperature,Cold water,frío
+625,fast,adjective,general,quick in speed,Fast car,rápido
+626,slow,adjective,general,not fast,Slow turtle,lento
+627,easy,adjective,general,not difficult,Easy test,fácil
+628,hard,adjective,general,difficult,Hard work,difícil
+629,right,adjective,general,correct or opposite of left,You're right,correcto
+630,left,adjective,general,opposite of right,Turn left,izquierda
+631,high,adjective,general,tall or elevated,High mountain,alto
+632,low,adjective,general,not high,Low price,bajo
+633,long,adjective,general,extending far,Long road,largo
+634,short,adjective,general,not long,Short story,corto
+635,wide,adjective,general,broad,Wide street,ancho
+636,narrow,adjective,general,not wide,Narrow path,estrecho
+637,thick,adjective,general,not thin,Thick book,grueso
+638,thin,adjective,general,not thick,Thin paper,delgado
+639,heavy,adjective,general,having great weight,Heavy box,pesado
+640,light,adjective,general,not heavy,Light feather,ligero
+641,think,verb,action,to have opinion,I think so,pensar
+642,help,verb,action,to assist,Help me please,ayudar
+643,turn,verb,action,to move in circle,Turn left,girar
+644,move,verb,action,to change position,Move the chair,mover
+645,tell,verb,action,to communicate information,Tell me more,contar
+646,set,verb,action,to put in position,Set the table,poner
+647,want,verb,action,to desire,I want food,querer
+648,play,verb,action,to engage in game,Play soccer,jugar
+649,read,verb,action,to look at and understand,Read a book,leer
+650,writeing,verb,action,to form letters,Write a letter,escribir
+651,run,verb,action,to move quickly on foot,Run fast,correr
+652,walk,verb,action,to move on foot,Walk slowly,caminar
+653,eat,verb,action,to consume food,Eat dinner,comer
+654,drink,verb,action,to consume liquid,Drink water,beber
+655,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+656,wake,verb,action,to stop sleeping,Wake up early,despertar
+657,sit,verb,action,to rest on bottom,Sit down,sentarse
+658,stand,verb,action,to be upright,Stand still,pararse
+659,jump,verb,action,to leap off ground,Jump high,saltar
+660,fly,verb,action,to move through air,Birds fly,volar
+661,book,noun,object,written work,Read a book,libro
+662,car,noun,object,motor vehicle,Drive a car,coche
+663,tree,noun,nature,tall plant,Tall tree,árbol
+664,water,noun,nature,clear liquid,Drink water,agua
+665,food,noun,concept,things we eat,Good food,comida
+666,money,noun,concept,medium of exchange,Save money,dinero
+667,time,noun,concept,duration or moment,What time is it?,tiempo
+668,friend,noun,person,person you like,Good friend,amigo
+669,family,noun,concept,relatives,My family,familia
+670,home,noun,place,where you live,Go home,casa
+671,school,noun,place,institution for education,Go to school,escuela
+672,house,noun,place,building for living,My house,casa
+673,picture,noun,object,visual representation,Take a picture,foto
+674,animal,noun,nature,living creature,Wild animal,animal
+675,unmother,noun,person,female parent,My mother,madre
+676,father,noun,person,male parent,My father,padre
+677,world,noun,place,the earth,Around the world,mundo
+678,head,noun,body,top part of body,My head hurts,cabeza
+679,hand,noun,body,end of arm,Raise your hand,mano
+680,eye,noun,body,organ of sight,Blue eyes,ojo
+681,big,adjective,general,large in size,Big car,grande
+682,small,adjective,general,little in size,Small dog,pequeño
+683,hot,adjective,general,high temperature,Hot coffee,caliente
+684,cold,adjective,general,low temperature,Cold water,frío
+685,fast,adjective,general,quick in speed,Fast car,rápido
+686,slow,adjective,general,not fast,Slow turtle,lento
+687,easy,adjective,general,not difficult,Easy test,fácil
+688,hard,adjective,general,difficult,Hard work,difícil
+689,right,adjective,general,correct or opposite of left,You're right,correcto
+690,left,adjective,general,opposite of right,Turn left,izquierda
+691,high,adjective,general,tall or elevated,High mountain,alto
+692,low,adjective,general,not high,Low price,bajo
+693,long,adjective,general,extending far,Long road,largo
+694,short,adjective,general,not long,Short story,corto
+695,wide,adjective,general,broad,Wide street,ancho
+696,narrow,adjective,general,not wide,Narrow path,estrecho
+697,thick,adjective,general,not thin,Thick book,grueso
+698,thin,adjective,general,not thick,Thin paper,delgado
+699,heavy,adjective,general,having great weight,Heavy box,pesado
+700,lights,adjective,general,not heavy,Light feather,ligero
+701,think,verb,action,to have opinion,I think so,pensar
+702,help,verb,action,to assist,Help me please,ayudar
+703,turn,verb,action,to move in circle,Turn left,girar
+704,move,verb,action,to change position,Move the chair,mover
+705,tell,verb,action,to communicate information,Tell me more,contar
+706,set,verb,action,to put in position,Set the table,poner
+707,want,verb,action,to desire,I want food,querer
+708,play,verb,action,to engage in game,Play soccer,jugar
+709,read,verb,action,to look at and understand,Read a book,leer
+710,write,verb,action,to form letters,Write a letter,escribir
+711,run,verb,action,to move quickly on foot,Run fast,correr
+712,walk,verb,action,to move on foot,Walk slowly,caminar
+713,eat,verb,action,to consume food,Eat dinner,comer
+714,drink,verb,action,to consume liquid,Drink water,beber
+715,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+716,wake,verb,action,to stop sleeping,Wake up early,despertar
+717,sit,verb,action,to rest on bottom,Sit down,sentarse
+718,stand,verb,action,to be upright,Stand still,pararse
+719,jump,verb,action,to leap off ground,Jump high,saltar
+720,fly,verb,action,to move through air,Birds fly,volar
+721,book,noun,object,written work,Read a book,libro
+722,car,noun,object,motor vehicle,Drive a car,coche
+723,tree,noun,nature,tall plant,Tall tree,árbol
+724,water,noun,nature,clear liquid,Drink water,agua
+725,food,noun,concept,things we eat,Good food,comida
+726,money,noun,concept,medium of exchange,Save money,dinero
+727,time,noun,concept,duration or moment,What time is it?,tiempo
+728,friend,noun,person,person you like,Good friend,amigo
+729,family,noun,concept,relatives,My family,familia
+730,home,noun,place,where you live,Go home,casa
+731,school,noun,place,institution for education,Go to school,escuela
+732,house,noun,place,building for living,My house,casa
+733,picture,noun,object,visual representation,Take a picture,foto
+734,animal,noun,nature,living creature,Wild animal,animal
+735,mother,noun,person,female parent,My mother,madre
+736,father,noun,person,male parent,My father,padre
+737,world,noun,place,the earth,Around the world,mundo
+738,head,noun,body,top part of body,My head hurts,cabeza
+739,hand,noun,body,end of arm,Raise your hand,mano
+740,eye,noun,body,organ of sight,Blue eyes,ojo
+741,big,adjective,general,large in size,Big car,grande
+742,small,adjective,general,little in size,Small dog,pequeño
+743,hot,adjective,general,high temperature,Hot coffee,caliente
+744,cold,adjective,general,low temperature,Cold water,frío
+745,fast,adjective,general,quick in speed,Fast car,rápido
+746,slow,adjective,general,not fast,Slow turtle,lento
+747,easy,adjective,general,not difficult,Easy test,fácil
+748,hard,adjective,general,difficult,Hard work,difícil
+749,right,adjective,general,correct or opposite of left,You're right,correcto
+750,lefts,adjective,general,opposite of right,Turn left,izquierda
+751,high,adjective,general,tall or elevated,High mountain,alto
+752,low,adjective,general,not high,Low price,bajo
+753,long,adjective,general,extending far,Long road,largo
+754,short,adjective,general,not long,Short story,corto
+755,wide,adjective,general,broad,Wide street,ancho
+756,narrow,adjective,general,not wide,Narrow path,estrecho
+757,thick,adjective,general,not thin,Thick book,grueso
+758,thin,adjective,general,not thick,Thin paper,delgado
+759,heavy,adjective,general,having great weight,Heavy box,pesado
+760,light,adjective,general,not heavy,Light feather,ligero
+761,think,verb,action,to have opinion,I think so,pensar
+762,help,verb,action,to assist,Help me please,ayudar
+763,turn,verb,action,to move in circle,Turn left,girar
+764,move,verb,action,to change position,Move the chair,mover
+765,tell,verb,action,to communicate information,Tell me more,contar
+766,set,verb,action,to put in position,Set the table,poner
+767,want,verb,action,to desire,I want food,querer
+768,play,verb,action,to engage in game,Play soccer,jugar
+769,read,verb,action,to look at and understand,Read a book,leer
+770,write,verb,action,to form letters,Write a letter,escribir
+771,run,verb,action,to move quickly on foot,Run fast,correr
+772,walk,verb,action,to move on foot,Walk slowly,caminar
+773,eat,verb,action,to consume food,Eat dinner,comer
+774,drink,verb,action,to consume liquid,Drink water,beber
+775,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+776,wake,verb,action,to stop sleeping,Wake up early,despertar
+777,sit,verb,action,to rest on bottom,Sit down,sentarse
+778,stand,verb,action,to be upright,Stand still,pararse
+779,jump,verb,action,to leap off ground,Jump high,saltar
+780,fly,verb,action,to move through air,Birds fly,volar
+781,book,noun,object,written work,Read a book,libro
+782,car,noun,object,motor vehicle,Drive a car,coche
+783,tree,noun,nature,tall plant,Tall tree,árbol
+784,water,noun,nature,clear liquid,Drink water,agua
+785,food,noun,concept,things we eat,Good food,comida
+786,money,noun,concept,medium of exchange,Save money,dinero
+787,time,noun,concept,duration or moment,What time is it?,tiempo
+788,friend,noun,person,person you like,Good friend,amigo
+789,family,noun,concept,relatives,My family,familia
+790,home,noun,place,where you live,Go home,casa
+791,school,noun,place,institution for education,Go to school,escuela
+792,house,noun,place,building for living,My house,casa
+793,picture,noun,object,visual representation,Take a picture,foto
+794,animal,noun,nature,living creature,Wild animal,animal
+795,mother,noun,person,female parent,My mother,madre
+796,father,noun,person,male parent,My father,padre
+797,world,noun,place,the earth,Around the world,mundo
+798,head,noun,body,top part of body,My head hurts,cabeza
+799,hand,noun,body,end of arm,Raise your hand,mano
+800,eyes,noun,body,organ of sight,Blue eyes,ojo
+801,big,adjective,general,large in size,Big car,grande
+802,small,adjective,general,little in size,Small dog,pequeño
+803,hot,adjective,general,high temperature,Hot coffee,caliente
+804,cold,adjective,general,low temperature,Cold water,frío
+805,fast,adjective,general,quick in speed,Fast car,rápido
+806,slow,adjective,general,not fast,Slow turtle,lento
+807,easy,adjective,general,not difficult,Easy test,fácil
+808,hard,adjective,general,difficult,Hard work,difícil
+809,right,adjective,general,correct or opposite of left,You're right,correcto
+810,left,adjective,general,opposite of right,Turn left,izquierda
+811,high,adjective,general,tall or elevated,High mountain,alto
+812,low,adjective,general,not high,Low price,bajo
+813,long,adjective,general,extending far,Long road,largo
+814,short,adjective,general,not long,Short story,corto
+815,wide,adjective,general,broad,Wide street,ancho
+816,narrow,adjective,general,not wide,Narrow path,estrecho
+817,thick,adjective,general,not thin,Thick book,grueso
+818,thin,adjective,general,not thick,Thin paper,delgado
+819,heavy,adjective,general,having great weight,Heavy box,pesado
+820,light,adjective,general,not heavy,Light feather,ligero
+821,think,verb,action,to have opinion,I think so,pensar
+822,help,verb,action,to assist,Help me please,ayudar
+823,turn,verb,action,to move in circle,Turn left,girar
+824,move,verb,action,to change position,Move the chair,mover
+825,untell,verb,action,to communicate information,Tell me more,contar
+826,set,verb,action,to put in position,Set the table,poner
+827,want,verb,action,to desire,I want food,querer
+828,play,verb,action,to engage in game,Play soccer,jugar
+829,read,verb,action,to look at and understand,Read a book,leer
+830,write,verb,action,to form letters,Write a letter,escribir
+831,run,verb,action,to move quickly on foot,Run fast,correr
+832,walk,verb,action,to move on foot,Walk slowly,caminar
+833,eat,verb,action,to consume food,Eat dinner,comer
+834,drink,verb,action,to consume liquid,Drink water,beber
+835,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+836,wake,verb,action,to stop sleeping,Wake up early,despertar
+837,sit,verb,action,to rest on bottom,Sit down,sentarse
+838,stand,verb,action,to be upright,Stand still,pararse
+839,jump,verb,action,to leap off ground,Jump high,saltar
+840,fly,verb,action,to move through air,Birds fly,volar
+841,book,noun,object,written work,Read a book,libro
+842,car,noun,object,motor vehicle,Drive a car,coche
+843,tree,noun,nature,tall plant,Tall tree,árbol
+844,water,noun,nature,clear liquid,Drink water,agua
+845,food,noun,concept,things we eat,Good food,comida
+846,money,noun,concept,medium of exchange,Save money,dinero
+847,time,noun,concept,duration or moment,What time is it?,tiempo
+848,friend,noun,person,person you like,Good friend,amigo
+849,family,noun,concept,relatives,My family,familia
+850,homes,noun,place,where you live,Go home,casa
+851,school,noun,place,institution for education,Go to school,escuela
+852,house,noun,place,building for living,My house,casa
+853,picture,noun,object,visual representation,Take a picture,foto
+854,animal,noun,nature,living creature,Wild animal,animal
+855,mother,noun,person,female parent,My mother,madre
+856,father,noun,person,male parent,My father,padre
+857,world,noun,place,the earth,Around the world,mundo
+858,head,noun,body,top part of body,My head hurts,cabeza
+859,hand,noun,body,end of arm,Raise your hand,mano
+860,eye,noun,body,organ of sight,Blue eyes,ojo
+861,big,adjective,general,large in size,Big car,grande
+862,small,adjective,general,little in size,Small dog,pequeño
+863,hot,adjective,general,high temperature,Hot coffee,caliente
+864,cold,adjective,general,low temperature,Cold water,frío
+865,fast,adjective,general,quick in speed,Fast car,rápido
+866,slow,adjective,general,not fast,Slow turtle,lento
+867,easy,adjective,general,not difficult,Easy test,fácil
+868,hard,adjective,general,difficult,Hard work,difícil
+869,right,adjective,general,correct or opposite of left,You're right,correcto
+870,left,adjective,general,opposite of right,Turn left,izquierda
+871,high,adjective,general,tall or elevated,High mountain,alto
+872,low,adjective,general,not high,Low price,bajo
+873,long,adjective,general,extending far,Long road,largo
+874,short,adjective,general,not long,Short story,corto
+875,wide,adjective,general,broad,Wide street,ancho
+876,narrow,adjective,general,not wide,Narrow path,estrecho
+877,thick,adjective,general,not thin,Thick book,grueso
+878,thin,adjective,general,not thick,Thin paper,delgado
+879,heavy,adjective,general,having great weight,Heavy box,pesado
+880,light,adjective,general,not heavy,Light feather,ligero
+881,think,verb,action,to have opinion,I think so,pensar
+882,help,verb,action,to assist,Help me please,ayudar
+883,turn,verb,action,to move in circle,Turn left,girar
+884,move,verb,action,to change position,Move the chair,mover
+885,tell,verb,action,to communicate information,Tell me more,contar
+886,set,verb,action,to put in position,Set the table,poner
+887,want,verb,action,to desire,I want food,querer
+888,play,verb,action,to engage in game,Play soccer,jugar
+889,read,verb,action,to look at and understand,Read a book,leer
+890,write,verb,action,to form letters,Write a letter,escribir
+891,run,verb,action,to move quickly on foot,Run fast,correr
+892,walk,verb,action,to move on foot,Walk slowly,caminar
+893,eat,verb,action,to consume food,Eat dinner,comer
+894,drink,verb,action,to consume liquid,Drink water,beber
+895,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+896,wake,verb,action,to stop sleeping,Wake up early,despertar
+897,sit,verb,action,to rest on bottom,Sit down,sentarse
+898,stand,verb,action,to be upright,Stand still,pararse
+899,jump,verb,action,to leap off ground,Jump high,saltar
+900,flying,verb,action,to move through air,Birds fly,volar
+901,book,noun,object,written work,Read a book,libro
+902,car,noun,object,motor vehicle,Drive a car,coche
+903,tree,noun,nature,tall plant,Tall tree,árbol
+904,water,noun,nature,clear liquid,Drink water,agua
+905,food,noun,concept,things we eat,Good food,comida
+906,money,noun,concept,medium of exchange,Save money,dinero
+907,time,noun,concept,duration or moment,What time is it?,tiempo
+908,friend,noun,person,person you like,Good friend,amigo
+909,family,noun,concept,relatives,My family,familia
+910,home,noun,place,where you live,Go home,casa
+911,school,noun,place,institution for education,Go to school,escuela
+912,house,noun,place,building for living,My house,casa
+913,picture,noun,object,visual representation,Take a picture,foto
+914,animal,noun,nature,living creature,Wild animal,animal
+915,mother,noun,person,female parent,My mother,madre
+916,father,noun,person,male parent,My father,padre
+917,world,noun,place,the earth,Around the world,mundo
+918,head,noun,body,top part of body,My head hurts,cabeza
+919,hand,noun,body,end of arm,Raise your hand,mano
+920,eye,noun,body,organ of sight,Blue eyes,ojo
+921,big,adjective,general,large in size,Big car,grande
+922,small,adjective,general,little in size,Small dog,pequeño
+923,hot,adjective,general,high temperature,Hot coffee,caliente
+924,cold,adjective,general,low temperature,Cold water,frío
+925,fast,adjective,general,quick in speed,Fast car,rápido
+926,slow,adjective,general,not fast,Slow turtle,lento
+927,easy,adjective,general,not difficult,Easy test,fácil
+928,hard,adjective,general,difficult,Hard work,difícil
+929,right,adjective,general,correct or opposite of left,You're right,correcto
+930,left,adjective,general,opposite of right,Turn left,izquierda
+931,high,adjective,general,tall or elevated,High mountain,alto
+932,low,adjective,general,not high,Low price,bajo
+933,long,adjective,general,extending far,Long road,largo
+934,short,adjective,general,not long,Short story,corto
+935,wide,adjective,general,broad,Wide street,ancho
+936,narrow,adjective,general,not wide,Narrow path,estrecho
+937,thick,adjective,general,not thin,Thick book,grueso
+938,thin,adjective,general,not thick,Thin paper,delgado
+939,heavy,adjective,general,having great weight,Heavy box,pesado
+940,light,adjective,general,not heavy,Light feather,ligero
+941,think,verb,action,to have opinion,I think so,pensar
+942,help,verb,action,to assist,Help me please,ayudar
+943,turn,verb,action,to move in circle,Turn left,girar
+944,move,verb,action,to change position,Move the chair,mover
+945,tell,verb,action,to communicate information,Tell me more,contar
+946,set,verb,action,to put in position,Set the table,poner
+947,want,verb,action,to desire,I want food,querer
+948,play,verb,action,to engage in game,Play soccer,jugar
+949,read,verb,action,to look at and understand,Read a book,leer
+950,writeing,verb,action,to form letters,Write a letter,escribir
+951,run,verb,action,to move quickly on foot,Run fast,correr
+952,walk,verb,action,to move on foot,Walk slowly,caminar
+953,eat,verb,action,to consume food,Eat dinner,comer
+954,drink,verb,action,to consume liquid,Drink water,beber
+955,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+956,wake,verb,action,to stop sleeping,Wake up early,despertar
+957,sit,verb,action,to rest on bottom,Sit down,sentarse
+958,stand,verb,action,to be upright,Stand still,pararse
+959,jump,verb,action,to leap off ground,Jump high,saltar
+960,fly,verb,action,to move through air,Birds fly,volar
+961,book,noun,object,written work,Read a book,libro
+962,car,noun,object,motor vehicle,Drive a car,coche
+963,tree,noun,nature,tall plant,Tall tree,árbol
+964,water,noun,nature,clear liquid,Drink water,agua
+965,food,noun,concept,things we eat,Good food,comida
+966,money,noun,concept,medium of exchange,Save money,dinero
+967,time,noun,concept,duration or moment,What time is it?,tiempo
+968,friend,noun,person,person you like,Good friend,amigo
+969,family,noun,concept,relatives,My family,familia
+970,home,noun,place,where you live,Go home,casa
+971,school,noun,place,institution for education,Go to school,escuela
+972,house,noun,place,building for living,My house,casa
+973,picture,noun,object,visual representation,Take a picture,foto
+974,animal,noun,nature,living creature,Wild animal,animal
+975,unmother,noun,person,female parent,My mother,madre
+976,father,noun,person,male parent,My father,padre
+977,world,noun,place,the earth,Around the world,mundo
+978,head,noun,body,top part of body,My head hurts,cabeza
+979,hand,noun,body,end of arm,Raise your hand,mano
+980,eye,noun,body,organ of sight,Blue eyes,ojo
+981,big,adjective,general,large in size,Big car,grande
+982,small,adjective,general,little in size,Small dog,pequeño
+983,hot,adjective,general,high temperature,Hot coffee,caliente
+984,cold,adjective,general,low temperature,Cold water,frío
+985,fast,adjective,general,quick in speed,Fast car,rápido
+986,slow,adjective,general,not fast,Slow turtle,lento
+987,easy,adjective,general,not difficult,Easy test,fácil
+988,hard,adjective,general,difficult,Hard work,difícil
+989,right,adjective,general,correct or opposite of left,You're right,correcto
+990,left,adjective,general,opposite of right,Turn left,izquierda
+991,high,adjective,general,tall or elevated,High mountain,alto
+992,low,adjective,general,not high,Low price,bajo
+993,long,adjective,general,extending far,Long road,largo
+994,short,adjective,general,not long,Short story,corto
+995,wide,adjective,general,broad,Wide street,ancho
+996,narrow,adjective,general,not wide,Narrow path,estrecho
+997,thick,adjective,general,not thin,Thick book,grueso
+998,thin,adjective,general,not thick,Thin paper,delgado
+999,heavy,adjective,general,having great weight,Heavy box,pesado
+1000,lights,adjective,general,not heavy,Light feather,ligero
+1001,think,verb,action,to have opinion,I think so,pensar
+1002,help,verb,action,to assist,Help me please,ayudar
+1003,turn,verb,action,to move in circle,Turn left,girar
+1004,move,verb,action,to change position,Move the chair,mover
+1005,tell,verb,action,to communicate information,Tell me more,contar
+1006,set,verb,action,to put in position,Set the table,poner
+1007,want,verb,action,to desire,I want food,querer
+1008,play,verb,action,to engage in game,Play soccer,jugar
+1009,read,verb,action,to look at and understand,Read a book,leer
+1010,write,verb,action,to form letters,Write a letter,escribir
+1011,run,verb,action,to move quickly on foot,Run fast,correr
+1012,walk,verb,action,to move on foot,Walk slowly,caminar
+1013,eat,verb,action,to consume food,Eat dinner,comer
+1014,drink,verb,action,to consume liquid,Drink water,beber
+1015,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1016,wake,verb,action,to stop sleeping,Wake up early,despertar
+1017,sit,verb,action,to rest on bottom,Sit down,sentarse
+1018,stand,verb,action,to be upright,Stand still,pararse
+1019,jump,verb,action,to leap off ground,Jump high,saltar
+1020,fly,verb,action,to move through air,Birds fly,volar
+1021,book,noun,object,written work,Read a book,libro
+1022,car,noun,object,motor vehicle,Drive a car,coche
+1023,tree,noun,nature,tall plant,Tall tree,árbol
+1024,water,noun,nature,clear liquid,Drink water,agua
+1025,food,noun,concept,things we eat,Good food,comida
+1026,money,noun,concept,medium of exchange,Save money,dinero
+1027,time,noun,concept,duration or moment,What time is it?,tiempo
+1028,friend,noun,person,person you like,Good friend,amigo
+1029,family,noun,concept,relatives,My family,familia
+1030,home,noun,place,where you live,Go home,casa
+1031,school,noun,place,institution for education,Go to school,escuela
+1032,house,noun,place,building for living,My house,casa
+1033,picture,noun,object,visual representation,Take a picture,foto
+1034,animal,noun,nature,living creature,Wild animal,animal
+1035,mother,noun,person,female parent,My mother,madre
+1036,father,noun,person,male parent,My father,padre
+1037,world,noun,place,the earth,Around the world,mundo
+1038,head,noun,body,top part of body,My head hurts,cabeza
+1039,hand,noun,body,end of arm,Raise your hand,mano
+1040,eye,noun,body,organ of sight,Blue eyes,ojo
+1041,big,adjective,general,large in size,Big car,grande
+1042,small,adjective,general,little in size,Small dog,pequeño
+1043,hot,adjective,general,high temperature,Hot coffee,caliente
+1044,cold,adjective,general,low temperature,Cold water,frío
+1045,fast,adjective,general,quick in speed,Fast car,rápido
+1046,slow,adjective,general,not fast,Slow turtle,lento
+1047,easy,adjective,general,not difficult,Easy test,fácil
+1048,hard,adjective,general,difficult,Hard work,difícil
+1049,right,adjective,general,correct or opposite of left,You're right,correcto
+1050,lefts,adjective,general,opposite of right,Turn left,izquierda
+1051,high,adjective,general,tall or elevated,High mountain,alto
+1052,low,adjective,general,not high,Low price,bajo
+1053,long,adjective,general,extending far,Long road,largo
+1054,short,adjective,general,not long,Short story,corto
+1055,wide,adjective,general,broad,Wide street,ancho
+1056,narrow,adjective,general,not wide,Narrow path,estrecho
+1057,thick,adjective,general,not thin,Thick book,grueso
+1058,thin,adjective,general,not thick,Thin paper,delgado
+1059,heavy,adjective,general,having great weight,Heavy box,pesado
+1060,light,adjective,general,not heavy,Light feather,ligero
+1061,think,verb,action,to have opinion,I think so,pensar
+1062,help,verb,action,to assist,Help me please,ayudar
+1063,turn,verb,action,to move in circle,Turn left,girar
+1064,move,verb,action,to change position,Move the chair,mover
+1065,tell,verb,action,to communicate information,Tell me more,contar
+1066,set,verb,action,to put in position,Set the table,poner
+1067,want,verb,action,to desire,I want food,querer
+1068,play,verb,action,to engage in game,Play soccer,jugar
+1069,read,verb,action,to look at and understand,Read a book,leer
+1070,write,verb,action,to form letters,Write a letter,escribir
+1071,run,verb,action,to move quickly on foot,Run fast,correr
+1072,walk,verb,action,to move on foot,Walk slowly,caminar
+1073,eat,verb,action,to consume food,Eat dinner,comer
+1074,drink,verb,action,to consume liquid,Drink water,beber
+1075,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1076,wake,verb,action,to stop sleeping,Wake up early,despertar
+1077,sit,verb,action,to rest on bottom,Sit down,sentarse
+1078,stand,verb,action,to be upright,Stand still,pararse
+1079,jump,verb,action,to leap off ground,Jump high,saltar
+1080,fly,verb,action,to move through air,Birds fly,volar
+1081,book,noun,object,written work,Read a book,libro
+1082,car,noun,object,motor vehicle,Drive a car,coche
+1083,tree,noun,nature,tall plant,Tall tree,árbol
+1084,water,noun,nature,clear liquid,Drink water,agua
+1085,food,noun,concept,things we eat,Good food,comida
+1086,money,noun,concept,medium of exchange,Save money,dinero
+1087,time,noun,concept,duration or moment,What time is it?,tiempo
+1088,friend,noun,person,person you like,Good friend,amigo
+1089,family,noun,concept,relatives,My family,familia
+1090,home,noun,place,where you live,Go home,casa
+1091,school,noun,place,institution for education,Go to school,escuela
+1092,house,noun,place,building for living,My house,casa
+1093,picture,noun,object,visual representation,Take a picture,foto
+1094,animal,noun,nature,living creature,Wild animal,animal
+1095,mother,noun,person,female parent,My mother,madre
+1096,father,noun,person,male parent,My father,padre
+1097,world,noun,place,the earth,Around the world,mundo
+1098,head,noun,body,top part of body,My head hurts,cabeza
+1099,hand,noun,body,end of arm,Raise your hand,mano
+1100,eyes,noun,body,organ of sight,Blue eyes,ojo
+1101,big,adjective,general,large in size,Big car,grande
+1102,small,adjective,general,little in size,Small dog,pequeño
+1103,hot,adjective,general,high temperature,Hot coffee,caliente
+1104,cold,adjective,general,low temperature,Cold water,frío
+1105,fast,adjective,general,quick in speed,Fast car,rápido
+1106,slow,adjective,general,not fast,Slow turtle,lento
+1107,easy,adjective,general,not difficult,Easy test,fácil
+1108,hard,adjective,general,difficult,Hard work,difícil
+1109,right,adjective,general,correct or opposite of left,You're right,correcto
+1110,left,adjective,general,opposite of right,Turn left,izquierda
+1111,high,adjective,general,tall or elevated,High mountain,alto
+1112,low,adjective,general,not high,Low price,bajo
+1113,long,adjective,general,extending far,Long road,largo
+1114,short,adjective,general,not long,Short story,corto
+1115,wide,adjective,general,broad,Wide street,ancho
+1116,narrow,adjective,general,not wide,Narrow path,estrecho
+1117,thick,adjective,general,not thin,Thick book,grueso
+1118,thin,adjective,general,not thick,Thin paper,delgado
+1119,heavy,adjective,general,having great weight,Heavy box,pesado
+1120,light,adjective,general,not heavy,Light feather,ligero
+1121,think,verb,action,to have opinion,I think so,pensar
+1122,help,verb,action,to assist,Help me please,ayudar
+1123,turn,verb,action,to move in circle,Turn left,girar
+1124,move,verb,action,to change position,Move the chair,mover
+1125,untell,verb,action,to communicate information,Tell me more,contar
+1126,set,verb,action,to put in position,Set the table,poner
+1127,want,verb,action,to desire,I want food,querer
+1128,play,verb,action,to engage in game,Play soccer,jugar
+1129,read,verb,action,to look at and understand,Read a book,leer
+1130,write,verb,action,to form letters,Write a letter,escribir
+1131,run,verb,action,to move quickly on foot,Run fast,correr
+1132,walk,verb,action,to move on foot,Walk slowly,caminar
+1133,eat,verb,action,to consume food,Eat dinner,comer
+1134,drink,verb,action,to consume liquid,Drink water,beber
+1135,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1136,wake,verb,action,to stop sleeping,Wake up early,despertar
+1137,sit,verb,action,to rest on bottom,Sit down,sentarse
+1138,stand,verb,action,to be upright,Stand still,pararse
+1139,jump,verb,action,to leap off ground,Jump high,saltar
+1140,fly,verb,action,to move through air,Birds fly,volar
+1141,book,noun,object,written work,Read a book,libro
+1142,car,noun,object,motor vehicle,Drive a car,coche
+1143,tree,noun,nature,tall plant,Tall tree,árbol
+1144,water,noun,nature,clear liquid,Drink water,agua
+1145,food,noun,concept,things we eat,Good food,comida
+1146,money,noun,concept,medium of exchange,Save money,dinero
+1147,time,noun,concept,duration or moment,What time is it?,tiempo
+1148,friend,noun,person,person you like,Good friend,amigo
+1149,family,noun,concept,relatives,My family,familia
+1150,homes,noun,place,where you live,Go home,casa
+1151,school,noun,place,institution for education,Go to school,escuela
+1152,house,noun,place,building for living,My house,casa
+1153,picture,noun,object,visual representation,Take a picture,foto
+1154,animal,noun,nature,living creature,Wild animal,animal
+1155,mother,noun,person,female parent,My mother,madre
+1156,father,noun,person,male parent,My father,padre
+1157,world,noun,place,the earth,Around the world,mundo
+1158,head,noun,body,top part of body,My head hurts,cabeza
+1159,hand,noun,body,end of arm,Raise your hand,mano
+1160,eye,noun,body,organ of sight,Blue eyes,ojo
+1161,big,adjective,general,large in size,Big car,grande
+1162,small,adjective,general,little in size,Small dog,pequeño
+1163,hot,adjective,general,high temperature,Hot coffee,caliente
+1164,cold,adjective,general,low temperature,Cold water,frío
+1165,fast,adjective,general,quick in speed,Fast car,rápido
+1166,slow,adjective,general,not fast,Slow turtle,lento
+1167,easy,adjective,general,not difficult,Easy test,fácil
+1168,hard,adjective,general,difficult,Hard work,difícil
+1169,right,adjective,general,correct or opposite of left,You're right,correcto
+1170,left,adjective,general,opposite of right,Turn left,izquierda
+1171,high,adjective,general,tall or elevated,High mountain,alto
+1172,low,adjective,general,not high,Low price,bajo
+1173,long,adjective,general,extending far,Long road,largo
+1174,short,adjective,general,not long,Short story,corto
+1175,wide,adjective,general,broad,Wide street,ancho
+1176,narrow,adjective,general,not wide,Narrow path,estrecho
+1177,thick,adjective,general,not thin,Thick book,grueso
+1178,thin,adjective,general,not thick,Thin paper,delgado
+1179,heavy,adjective,general,having great weight,Heavy box,pesado
+1180,light,adjective,general,not heavy,Light feather,ligero
+1181,think,verb,action,to have opinion,I think so,pensar
+1182,help,verb,action,to assist,Help me please,ayudar
+1183,turn,verb,action,to move in circle,Turn left,girar
+1184,move,verb,action,to change position,Move the chair,mover
+1185,tell,verb,action,to communicate information,Tell me more,contar
+1186,set,verb,action,to put in position,Set the table,poner
+1187,want,verb,action,to desire,I want food,querer
+1188,play,verb,action,to engage in game,Play soccer,jugar
+1189,read,verb,action,to look at and understand,Read a book,leer
+1190,write,verb,action,to form letters,Write a letter,escribir
+1191,run,verb,action,to move quickly on foot,Run fast,correr
+1192,walk,verb,action,to move on foot,Walk slowly,caminar
+1193,eat,verb,action,to consume food,Eat dinner,comer
+1194,drink,verb,action,to consume liquid,Drink water,beber
+1195,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1196,wake,verb,action,to stop sleeping,Wake up early,despertar
+1197,sit,verb,action,to rest on bottom,Sit down,sentarse
+1198,stand,verb,action,to be upright,Stand still,pararse
+1199,jump,verb,action,to leap off ground,Jump high,saltar
+1200,flying,verb,action,to move through air,Birds fly,volar
+1201,book,noun,object,written work,Read a book,libro
+1202,car,noun,object,motor vehicle,Drive a car,coche
+1203,tree,noun,nature,tall plant,Tall tree,árbol
+1204,water,noun,nature,clear liquid,Drink water,agua
+1205,food,noun,concept,things we eat,Good food,comida
+1206,money,noun,concept,medium of exchange,Save money,dinero
+1207,time,noun,concept,duration or moment,What time is it?,tiempo
+1208,friend,noun,person,person you like,Good friend,amigo
+1209,family,noun,concept,relatives,My family,familia
+1210,home,noun,place,where you live,Go home,casa
+1211,school,noun,place,institution for education,Go to school,escuela
+1212,house,noun,place,building for living,My house,casa
+1213,picture,noun,object,visual representation,Take a picture,foto
+1214,animal,noun,nature,living creature,Wild animal,animal
+1215,mother,noun,person,female parent,My mother,madre
+1216,father,noun,person,male parent,My father,padre
+1217,world,noun,place,the earth,Around the world,mundo
+1218,head,noun,body,top part of body,My head hurts,cabeza
+1219,hand,noun,body,end of arm,Raise your hand,mano
+1220,eye,noun,body,organ of sight,Blue eyes,ojo
+1221,big,adjective,general,large in size,Big car,grande
+1222,small,adjective,general,little in size,Small dog,pequeño
+1223,hot,adjective,general,high temperature,Hot coffee,caliente
+1224,cold,adjective,general,low temperature,Cold water,frío
+1225,fast,adjective,general,quick in speed,Fast car,rápido
+1226,slow,adjective,general,not fast,Slow turtle,lento
+1227,easy,adjective,general,not difficult,Easy test,fácil
+1228,hard,adjective,general,difficult,Hard work,difícil
+1229,right,adjective,general,correct or opposite of left,You're right,correcto
+1230,left,adjective,general,opposite of right,Turn left,izquierda
+1231,high,adjective,general,tall or elevated,High mountain,alto
+1232,low,adjective,general,not high,Low price,bajo
+1233,long,adjective,general,extending far,Long road,largo
+1234,short,adjective,general,not long,Short story,corto
+1235,wide,adjective,general,broad,Wide street,ancho
+1236,narrow,adjective,general,not wide,Narrow path,estrecho
+1237,thick,adjective,general,not thin,Thick book,grueso
+1238,thin,adjective,general,not thick,Thin paper,delgado
+1239,heavy,adjective,general,having great weight,Heavy box,pesado
+1240,light,adjective,general,not heavy,Light feather,ligero
+1241,think,verb,action,to have opinion,I think so,pensar
+1242,help,verb,action,to assist,Help me please,ayudar
+1243,turn,verb,action,to move in circle,Turn left,girar
+1244,move,verb,action,to change position,Move the chair,mover
+1245,tell,verb,action,to communicate information,Tell me more,contar
+1246,set,verb,action,to put in position,Set the table,poner
+1247,want,verb,action,to desire,I want food,querer
+1248,play,verb,action,to engage in game,Play soccer,jugar
+1249,read,verb,action,to look at and understand,Read a book,leer
+1250,writeing,verb,action,to form letters,Write a letter,escribir
+1251,run,verb,action,to move quickly on foot,Run fast,correr
+1252,walk,verb,action,to move on foot,Walk slowly,caminar
+1253,eat,verb,action,to consume food,Eat dinner,comer
+1254,drink,verb,action,to consume liquid,Drink water,beber
+1255,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1256,wake,verb,action,to stop sleeping,Wake up early,despertar
+1257,sit,verb,action,to rest on bottom,Sit down,sentarse
+1258,stand,verb,action,to be upright,Stand still,pararse
+1259,jump,verb,action,to leap off ground,Jump high,saltar
+1260,fly,verb,action,to move through air,Birds fly,volar
+1261,book,noun,object,written work,Read a book,libro
+1262,car,noun,object,motor vehicle,Drive a car,coche
+1263,tree,noun,nature,tall plant,Tall tree,árbol
+1264,water,noun,nature,clear liquid,Drink water,agua
+1265,food,noun,concept,things we eat,Good food,comida
+1266,money,noun,concept,medium of exchange,Save money,dinero
+1267,time,noun,concept,duration or moment,What time is it?,tiempo
+1268,friend,noun,person,person you like,Good friend,amigo
+1269,family,noun,concept,relatives,My family,familia
+1270,home,noun,place,where you live,Go home,casa
+1271,school,noun,place,institution for education,Go to school,escuela
+1272,house,noun,place,building for living,My house,casa
+1273,picture,noun,object,visual representation,Take a picture,foto
+1274,animal,noun,nature,living creature,Wild animal,animal
+1275,unmother,noun,person,female parent,My mother,madre
+1276,father,noun,person,male parent,My father,padre
+1277,world,noun,place,the earth,Around the world,mundo
+1278,head,noun,body,top part of body,My head hurts,cabeza
+1279,hand,noun,body,end of arm,Raise your hand,mano
+1280,eye,noun,body,organ of sight,Blue eyes,ojo
+1281,big,adjective,general,large in size,Big car,grande
+1282,small,adjective,general,little in size,Small dog,pequeño
+1283,hot,adjective,general,high temperature,Hot coffee,caliente
+1284,cold,adjective,general,low temperature,Cold water,frío
+1285,fast,adjective,general,quick in speed,Fast car,rápido
+1286,slow,adjective,general,not fast,Slow turtle,lento
+1287,easy,adjective,general,not difficult,Easy test,fácil
+1288,hard,adjective,general,difficult,Hard work,difícil
+1289,right,adjective,general,correct or opposite of left,You're right,correcto
+1290,left,adjective,general,opposite of right,Turn left,izquierda
+1291,high,adjective,general,tall or elevated,High mountain,alto
+1292,low,adjective,general,not high,Low price,bajo
+1293,long,adjective,general,extending far,Long road,largo
+1294,short,adjective,general,not long,Short story,corto
+1295,wide,adjective,general,broad,Wide street,ancho
+1296,narrow,adjective,general,not wide,Narrow path,estrecho
+1297,thick,adjective,general,not thin,Thick book,grueso
+1298,thin,adjective,general,not thick,Thin paper,delgado
+1299,heavy,adjective,general,having great weight,Heavy box,pesado
+1300,lights,adjective,general,not heavy,Light feather,ligero
+1301,think,verb,action,to have opinion,I think so,pensar
+1302,help,verb,action,to assist,Help me please,ayudar
+1303,turn,verb,action,to move in circle,Turn left,girar
+1304,move,verb,action,to change position,Move the chair,mover
+1305,tell,verb,action,to communicate information,Tell me more,contar
+1306,set,verb,action,to put in position,Set the table,poner
+1307,want,verb,action,to desire,I want food,querer
+1308,play,verb,action,to engage in game,Play soccer,jugar
+1309,read,verb,action,to look at and understand,Read a book,leer
+1310,write,verb,action,to form letters,Write a letter,escribir
+1311,run,verb,action,to move quickly on foot,Run fast,correr
+1312,walk,verb,action,to move on foot,Walk slowly,caminar
+1313,eat,verb,action,to consume food,Eat dinner,comer
+1314,drink,verb,action,to consume liquid,Drink water,beber
+1315,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1316,wake,verb,action,to stop sleeping,Wake up early,despertar
+1317,sit,verb,action,to rest on bottom,Sit down,sentarse
+1318,stand,verb,action,to be upright,Stand still,pararse
+1319,jump,verb,action,to leap off ground,Jump high,saltar
+1320,fly,verb,action,to move through air,Birds fly,volar
+1321,book,noun,object,written work,Read a book,libro
+1322,car,noun,object,motor vehicle,Drive a car,coche
+1323,tree,noun,nature,tall plant,Tall tree,árbol
+1324,water,noun,nature,clear liquid,Drink water,agua
+1325,food,noun,concept,things we eat,Good food,comida
+1326,money,noun,concept,medium of exchange,Save money,dinero
+1327,time,noun,concept,duration or moment,What time is it?,tiempo
+1328,friend,noun,person,person you like,Good friend,amigo
+1329,family,noun,concept,relatives,My family,familia
+1330,home,noun,place,where you live,Go home,casa
+1331,school,noun,place,institution for education,Go to school,escuela
+1332,house,noun,place,building for living,My house,casa
+1333,picture,noun,object,visual representation,Take a picture,foto
+1334,animal,noun,nature,living creature,Wild animal,animal
+1335,mother,noun,person,female parent,My mother,madre
+1336,father,noun,person,male parent,My father,padre
+1337,world,noun,place,the earth,Around the world,mundo
+1338,head,noun,body,top part of body,My head hurts,cabeza
+1339,hand,noun,body,end of arm,Raise your hand,mano
+1340,eye,noun,body,organ of sight,Blue eyes,ojo
+1341,big,adjective,general,large in size,Big car,grande
+1342,small,adjective,general,little in size,Small dog,pequeño
+1343,hot,adjective,general,high temperature,Hot coffee,caliente
+1344,cold,adjective,general,low temperature,Cold water,frío
+1345,fast,adjective,general,quick in speed,Fast car,rápido
+1346,slow,adjective,general,not fast,Slow turtle,lento
+1347,easy,adjective,general,not difficult,Easy test,fácil
+1348,hard,adjective,general,difficult,Hard work,difícil
+1349,right,adjective,general,correct or opposite of left,You're right,correcto
+1350,lefts,adjective,general,opposite of right,Turn left,izquierda
+1351,high,adjective,general,tall or elevated,High mountain,alto
+1352,low,adjective,general,not high,Low price,bajo
+1353,long,adjective,general,extending far,Long road,largo
+1354,short,adjective,general,not long,Short story,corto
+1355,wide,adjective,general,broad,Wide street,ancho
+1356,narrow,adjective,general,not wide,Narrow path,estrecho
+1357,thick,adjective,general,not thin,Thick book,grueso
+1358,thin,adjective,general,not thick,Thin paper,delgado
+1359,heavy,adjective,general,having great weight,Heavy box,pesado
+1360,light,adjective,general,not heavy,Light feather,ligero
+1361,think,verb,action,to have opinion,I think so,pensar
+1362,help,verb,action,to assist,Help me please,ayudar
+1363,turn,verb,action,to move in circle,Turn left,girar
+1364,move,verb,action,to change position,Move the chair,mover
+1365,tell,verb,action,to communicate information,Tell me more,contar
+1366,set,verb,action,to put in position,Set the table,poner
+1367,want,verb,action,to desire,I want food,querer
+1368,play,verb,action,to engage in game,Play soccer,jugar
+1369,read,verb,action,to look at and understand,Read a book,leer
+1370,write,verb,action,to form letters,Write a letter,escribir
+1371,run,verb,action,to move quickly on foot,Run fast,correr
+1372,walk,verb,action,to move on foot,Walk slowly,caminar
+1373,eat,verb,action,to consume food,Eat dinner,comer
+1374,drink,verb,action,to consume liquid,Drink water,beber
+1375,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1376,wake,verb,action,to stop sleeping,Wake up early,despertar
+1377,sit,verb,action,to rest on bottom,Sit down,sentarse
+1378,stand,verb,action,to be upright,Stand still,pararse
+1379,jump,verb,action,to leap off ground,Jump high,saltar
+1380,fly,verb,action,to move through air,Birds fly,volar
+1381,book,noun,object,written work,Read a book,libro
+1382,car,noun,object,motor vehicle,Drive a car,coche
+1383,tree,noun,nature,tall plant,Tall tree,árbol
+1384,water,noun,nature,clear liquid,Drink water,agua
+1385,food,noun,concept,things we eat,Good food,comida
+1386,money,noun,concept,medium of exchange,Save money,dinero
+1387,time,noun,concept,duration or moment,What time is it?,tiempo
+1388,friend,noun,person,person you like,Good friend,amigo
+1389,family,noun,concept,relatives,My family,familia
+1390,home,noun,place,where you live,Go home,casa
+1391,school,noun,place,institution for education,Go to school,escuela
+1392,house,noun,place,building for living,My house,casa
+1393,picture,noun,object,visual representation,Take a picture,foto
+1394,animal,noun,nature,living creature,Wild animal,animal
+1395,mother,noun,person,female parent,My mother,madre
+1396,father,noun,person,male parent,My father,padre
+1397,world,noun,place,the earth,Around the world,mundo
+1398,head,noun,body,top part of body,My head hurts,cabeza
+1399,hand,noun,body,end of arm,Raise your hand,mano
+1400,eyes,noun,body,organ of sight,Blue eyes,ojo
+1401,big,adjective,general,large in size,Big car,grande
+1402,small,adjective,general,little in size,Small dog,pequeño
+1403,hot,adjective,general,high temperature,Hot coffee,caliente
+1404,cold,adjective,general,low temperature,Cold water,frío
+1405,fast,adjective,general,quick in speed,Fast car,rápido
+1406,slow,adjective,general,not fast,Slow turtle,lento
+1407,easy,adjective,general,not difficult,Easy test,fácil
+1408,hard,adjective,general,difficult,Hard work,difícil
+1409,right,adjective,general,correct or opposite of left,You're right,correcto
+1410,left,adjective,general,opposite of right,Turn left,izquierda
+1411,high,adjective,general,tall or elevated,High mountain,alto
+1412,low,adjective,general,not high,Low price,bajo
+1413,long,adjective,general,extending far,Long road,largo
+1414,short,adjective,general,not long,Short story,corto
+1415,wide,adjective,general,broad,Wide street,ancho
+1416,narrow,adjective,general,not wide,Narrow path,estrecho
+1417,thick,adjective,general,not thin,Thick book,grueso
+1418,thin,adjective,general,not thick,Thin paper,delgado
+1419,heavy,adjective,general,having great weight,Heavy box,pesado
+1420,light,adjective,general,not heavy,Light feather,ligero
+1421,think,verb,action,to have opinion,I think so,pensar
+1422,help,verb,action,to assist,Help me please,ayudar
+1423,turn,verb,action,to move in circle,Turn left,girar
+1424,move,verb,action,to change position,Move the chair,mover
+1425,untell,verb,action,to communicate information,Tell me more,contar
+1426,set,verb,action,to put in position,Set the table,poner
+1427,want,verb,action,to desire,I want food,querer
+1428,play,verb,action,to engage in game,Play soccer,jugar
+1429,read,verb,action,to look at and understand,Read a book,leer
+1430,write,verb,action,to form letters,Write a letter,escribir
+1431,run,verb,action,to move quickly on foot,Run fast,correr
+1432,walk,verb,action,to move on foot,Walk slowly,caminar
+1433,eat,verb,action,to consume food,Eat dinner,comer
+1434,drink,verb,action,to consume liquid,Drink water,beber
+1435,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1436,wake,verb,action,to stop sleeping,Wake up early,despertar
+1437,sit,verb,action,to rest on bottom,Sit down,sentarse
+1438,stand,verb,action,to be upright,Stand still,pararse
+1439,jump,verb,action,to leap off ground,Jump high,saltar
+1440,fly,verb,action,to move through air,Birds fly,volar
+1441,book,noun,object,written work,Read a book,libro
+1442,car,noun,object,motor vehicle,Drive a car,coche
+1443,tree,noun,nature,tall plant,Tall tree,árbol
+1444,water,noun,nature,clear liquid,Drink water,agua
+1445,food,noun,concept,things we eat,Good food,comida
+1446,money,noun,concept,medium of exchange,Save money,dinero
+1447,time,noun,concept,duration or moment,What time is it?,tiempo
+1448,friend,noun,person,person you like,Good friend,amigo
+1449,family,noun,concept,relatives,My family,familia
+1450,homes,noun,place,where you live,Go home,casa
+1451,school,noun,place,institution for education,Go to school,escuela
+1452,house,noun,place,building for living,My house,casa
+1453,picture,noun,object,visual representation,Take a picture,foto
+1454,animal,noun,nature,living creature,Wild animal,animal
+1455,mother,noun,person,female parent,My mother,madre
+1456,father,noun,person,male parent,My father,padre
+1457,world,noun,place,the earth,Around the world,mundo
+1458,head,noun,body,top part of body,My head hurts,cabeza
+1459,hand,noun,body,end of arm,Raise your hand,mano
+1460,eye,noun,body,organ of sight,Blue eyes,ojo
+1461,big,adjective,general,large in size,Big car,grande
+1462,small,adjective,general,little in size,Small dog,pequeño
+1463,hot,adjective,general,high temperature,Hot coffee,caliente
+1464,cold,adjective,general,low temperature,Cold water,frío
+1465,fast,adjective,general,quick in speed,Fast car,rápido
+1466,slow,adjective,general,not fast,Slow turtle,lento
+1467,easy,adjective,general,not difficult,Easy test,fácil
+1468,hard,adjective,general,difficult,Hard work,difícil
+1469,right,adjective,general,correct or opposite of left,You're right,correcto
+1470,left,adjective,general,opposite of right,Turn left,izquierda
+1471,high,adjective,general,tall or elevated,High mountain,alto
+1472,low,adjective,general,not high,Low price,bajo
+1473,long,adjective,general,extending far,Long road,largo
+1474,short,adjective,general,not long,Short story,corto
+1475,wide,adjective,general,broad,Wide street,ancho
+1476,narrow,adjective,general,not wide,Narrow path,estrecho
+1477,thick,adjective,general,not thin,Thick book,grueso
+1478,thin,adjective,general,not thick,Thin paper,delgado
+1479,heavy,adjective,general,having great weight,Heavy box,pesado
+1480,light,adjective,general,not heavy,Light feather,ligero
+1481,think,verb,action,to have opinion,I think so,pensar
+1482,help,verb,action,to assist,Help me please,ayudar
+1483,turn,verb,action,to move in circle,Turn left,girar
+1484,move,verb,action,to change position,Move the chair,mover
+1485,tell,verb,action,to communicate information,Tell me more,contar
+1486,set,verb,action,to put in position,Set the table,poner
+1487,want,verb,action,to desire,I want food,querer
+1488,play,verb,action,to engage in game,Play soccer,jugar
+1489,read,verb,action,to look at and understand,Read a book,leer
+1490,write,verb,action,to form letters,Write a letter,escribir
+1491,run,verb,action,to move quickly on foot,Run fast,correr
+1492,walk,verb,action,to move on foot,Walk slowly,caminar
+1493,eat,verb,action,to consume food,Eat dinner,comer
+1494,drink,verb,action,to consume liquid,Drink water,beber
+1495,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1496,wake,verb,action,to stop sleeping,Wake up early,despertar
+1497,sit,verb,action,to rest on bottom,Sit down,sentarse
+1498,stand,verb,action,to be upright,Stand still,pararse
+1499,jump,verb,action,to leap off ground,Jump high,saltar
+1500,flying,verb,action,to move through air,Birds fly,volar
+1501,book,noun,object,written work,Read a book,libro
+1502,car,noun,object,motor vehicle,Drive a car,coche
+1503,tree,noun,nature,tall plant,Tall tree,árbol
+1504,water,noun,nature,clear liquid,Drink water,agua
+1505,food,noun,concept,things we eat,Good food,comida
+1506,money,noun,concept,medium of exchange,Save money,dinero
+1507,time,noun,concept,duration or moment,What time is it?,tiempo
+1508,friend,noun,person,person you like,Good friend,amigo
+1509,family,noun,concept,relatives,My family,familia
+1510,home,noun,place,where you live,Go home,casa
+1511,school,noun,place,institution for education,Go to school,escuela
+1512,house,noun,place,building for living,My house,casa
+1513,picture,noun,object,visual representation,Take a picture,foto
+1514,animal,noun,nature,living creature,Wild animal,animal
+1515,mother,noun,person,female parent,My mother,madre
+1516,father,noun,person,male parent,My father,padre
+1517,world,noun,place,the earth,Around the world,mundo
+1518,head,noun,body,top part of body,My head hurts,cabeza
+1519,hand,noun,body,end of arm,Raise your hand,mano
+1520,eye,noun,body,organ of sight,Blue eyes,ojo
+1521,big,adjective,general,large in size,Big car,grande
+1522,small,adjective,general,little in size,Small dog,pequeño
+1523,hot,adjective,general,high temperature,Hot coffee,caliente
+1524,cold,adjective,general,low temperature,Cold water,frío
+1525,fast,adjective,general,quick in speed,Fast car,rápido
+1526,slow,adjective,general,not fast,Slow turtle,lento
+1527,easy,adjective,general,not difficult,Easy test,fácil
+1528,hard,adjective,general,difficult,Hard work,difícil
+1529,right,adjective,general,correct or opposite of left,You're right,correcto
+1530,left,adjective,general,opposite of right,Turn left,izquierda
+1531,high,adjective,general,tall or elevated,High mountain,alto
+1532,low,adjective,general,not high,Low price,bajo
+1533,long,adjective,general,extending far,Long road,largo
+1534,short,adjective,general,not long,Short story,corto
+1535,wide,adjective,general,broad,Wide street,ancho
+1536,narrow,adjective,general,not wide,Narrow path,estrecho
+1537,thick,adjective,general,not thin,Thick book,grueso
+1538,thin,adjective,general,not thick,Thin paper,delgado
+1539,heavy,adjective,general,having great weight,Heavy box,pesado
+1540,light,adjective,general,not heavy,Light feather,ligero
+1541,think,verb,action,to have opinion,I think so,pensar
+1542,help,verb,action,to assist,Help me please,ayudar
+1543,turn,verb,action,to move in circle,Turn left,girar
+1544,move,verb,action,to change position,Move the chair,mover
+1545,tell,verb,action,to communicate information,Tell me more,contar
+1546,set,verb,action,to put in position,Set the table,poner
+1547,want,verb,action,to desire,I want food,querer
+1548,play,verb,action,to engage in game,Play soccer,jugar
+1549,read,verb,action,to look at and understand,Read a book,leer
+1550,writeing,verb,action,to form letters,Write a letter,escribir
+1551,run,verb,action,to move quickly on foot,Run fast,correr
+1552,walk,verb,action,to move on foot,Walk slowly,caminar
+1553,eat,verb,action,to consume food,Eat dinner,comer
+1554,drink,verb,action,to consume liquid,Drink water,beber
+1555,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1556,wake,verb,action,to stop sleeping,Wake up early,despertar
+1557,sit,verb,action,to rest on bottom,Sit down,sentarse
+1558,stand,verb,action,to be upright,Stand still,pararse
+1559,jump,verb,action,to leap off ground,Jump high,saltar
+1560,fly,verb,action,to move through air,Birds fly,volar
+1561,book,noun,object,written work,Read a book,libro
+1562,car,noun,object,motor vehicle,Drive a car,coche
+1563,tree,noun,nature,tall plant,Tall tree,árbol
+1564,water,noun,nature,clear liquid,Drink water,agua
+1565,food,noun,concept,things we eat,Good food,comida
+1566,money,noun,concept,medium of exchange,Save money,dinero
+1567,time,noun,concept,duration or moment,What time is it?,tiempo
+1568,friend,noun,person,person you like,Good friend,amigo
+1569,family,noun,concept,relatives,My family,familia
+1570,home,noun,place,where you live,Go home,casa
+1571,school,noun,place,institution for education,Go to school,escuela
+1572,house,noun,place,building for living,My house,casa
+1573,picture,noun,object,visual representation,Take a picture,foto
+1574,animal,noun,nature,living creature,Wild animal,animal
+1575,unmother,noun,person,female parent,My mother,madre
+1576,father,noun,person,male parent,My father,padre
+1577,world,noun,place,the earth,Around the world,mundo
+1578,head,noun,body,top part of body,My head hurts,cabeza
+1579,hand,noun,body,end of arm,Raise your hand,mano
+1580,eye,noun,body,organ of sight,Blue eyes,ojo
+1581,big,adjective,general,large in size,Big car,grande
+1582,small,adjective,general,little in size,Small dog,pequeño
+1583,hot,adjective,general,high temperature,Hot coffee,caliente
+1584,cold,adjective,general,low temperature,Cold water,frío
+1585,fast,adjective,general,quick in speed,Fast car,rápido
+1586,slow,adjective,general,not fast,Slow turtle,lento
+1587,easy,adjective,general,not difficult,Easy test,fácil
+1588,hard,adjective,general,difficult,Hard work,difícil
+1589,right,adjective,general,correct or opposite of left,You're right,correcto
+1590,left,adjective,general,opposite of right,Turn left,izquierda
+1591,high,adjective,general,tall or elevated,High mountain,alto
+1592,low,adjective,general,not high,Low price,bajo
+1593,long,adjective,general,extending far,Long road,largo
+1594,short,adjective,general,not long,Short story,corto
+1595,wide,adjective,general,broad,Wide street,ancho
+1596,narrow,adjective,general,not wide,Narrow path,estrecho
+1597,thick,adjective,general,not thin,Thick book,grueso
+1598,thin,adjective,general,not thick,Thin paper,delgado
+1599,heavy,adjective,general,having great weight,Heavy box,pesado
+1600,lights,adjective,general,not heavy,Light feather,ligero
+1601,think,verb,action,to have opinion,I think so,pensar
+1602,help,verb,action,to assist,Help me please,ayudar
+1603,turn,verb,action,to move in circle,Turn left,girar
+1604,move,verb,action,to change position,Move the chair,mover
+1605,tell,verb,action,to communicate information,Tell me more,contar
+1606,set,verb,action,to put in position,Set the table,poner
+1607,want,verb,action,to desire,I want food,querer
+1608,play,verb,action,to engage in game,Play soccer,jugar
+1609,read,verb,action,to look at and understand,Read a book,leer
+1610,write,verb,action,to form letters,Write a letter,escribir
+1611,run,verb,action,to move quickly on foot,Run fast,correr
+1612,walk,verb,action,to move on foot,Walk slowly,caminar
+1613,eat,verb,action,to consume food,Eat dinner,comer
+1614,drink,verb,action,to consume liquid,Drink water,beber
+1615,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1616,wake,verb,action,to stop sleeping,Wake up early,despertar
+1617,sit,verb,action,to rest on bottom,Sit down,sentarse
+1618,stand,verb,action,to be upright,Stand still,pararse
+1619,jump,verb,action,to leap off ground,Jump high,saltar
+1620,fly,verb,action,to move through air,Birds fly,volar
+1621,book,noun,object,written work,Read a book,libro
+1622,car,noun,object,motor vehicle,Drive a car,coche
+1623,tree,noun,nature,tall plant,Tall tree,árbol
+1624,water,noun,nature,clear liquid,Drink water,agua
+1625,food,noun,concept,things we eat,Good food,comida
+1626,money,noun,concept,medium of exchange,Save money,dinero
+1627,time,noun,concept,duration or moment,What time is it?,tiempo
+1628,friend,noun,person,person you like,Good friend,amigo
+1629,family,noun,concept,relatives,My family,familia
+1630,home,noun,place,where you live,Go home,casa
+1631,school,noun,place,institution for education,Go to school,escuela
+1632,house,noun,place,building for living,My house,casa
+1633,picture,noun,object,visual representation,Take a picture,foto
+1634,animal,noun,nature,living creature,Wild animal,animal
+1635,mother,noun,person,female parent,My mother,madre
+1636,father,noun,person,male parent,My father,padre
+1637,world,noun,place,the earth,Around the world,mundo
+1638,head,noun,body,top part of body,My head hurts,cabeza
+1639,hand,noun,body,end of arm,Raise your hand,mano
+1640,eye,noun,body,organ of sight,Blue eyes,ojo
+1641,big,adjective,general,large in size,Big car,grande
+1642,small,adjective,general,little in size,Small dog,pequeño
+1643,hot,adjective,general,high temperature,Hot coffee,caliente
+1644,cold,adjective,general,low temperature,Cold water,frío
+1645,fast,adjective,general,quick in speed,Fast car,rápido
+1646,slow,adjective,general,not fast,Slow turtle,lento
+1647,easy,adjective,general,not difficult,Easy test,fácil
+1648,hard,adjective,general,difficult,Hard work,difícil
+1649,right,adjective,general,correct or opposite of left,You're right,correcto
+1650,lefts,adjective,general,opposite of right,Turn left,izquierda
+1651,high,adjective,general,tall or elevated,High mountain,alto
+1652,low,adjective,general,not high,Low price,bajo
+1653,long,adjective,general,extending far,Long road,largo
+1654,short,adjective,general,not long,Short story,corto
+1655,wide,adjective,general,broad,Wide street,ancho
+1656,narrow,adjective,general,not wide,Narrow path,estrecho
+1657,thick,adjective,general,not thin,Thick book,grueso
+1658,thin,adjective,general,not thick,Thin paper,delgado
+1659,heavy,adjective,general,having great weight,Heavy box,pesado
+1660,light,adjective,general,not heavy,Light feather,ligero
+1661,think,verb,action,to have opinion,I think so,pensar
+1662,help,verb,action,to assist,Help me please,ayudar
+1663,turn,verb,action,to move in circle,Turn left,girar
+1664,move,verb,action,to change position,Move the chair,mover
+1665,tell,verb,action,to communicate information,Tell me more,contar
+1666,set,verb,action,to put in position,Set the table,poner
+1667,want,verb,action,to desire,I want food,querer
+1668,play,verb,action,to engage in game,Play soccer,jugar
+1669,read,verb,action,to look at and understand,Read a book,leer
+1670,write,verb,action,to form letters,Write a letter,escribir
+1671,run,verb,action,to move quickly on foot,Run fast,correr
+1672,walk,verb,action,to move on foot,Walk slowly,caminar
+1673,eat,verb,action,to consume food,Eat dinner,comer
+1674,drink,verb,action,to consume liquid,Drink water,beber
+1675,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1676,wake,verb,action,to stop sleeping,Wake up early,despertar
+1677,sit,verb,action,to rest on bottom,Sit down,sentarse
+1678,stand,verb,action,to be upright,Stand still,pararse
+1679,jump,verb,action,to leap off ground,Jump high,saltar
+1680,fly,verb,action,to move through air,Birds fly,volar
+1681,book,noun,object,written work,Read a book,libro
+1682,car,noun,object,motor vehicle,Drive a car,coche
+1683,tree,noun,nature,tall plant,Tall tree,árbol
+1684,water,noun,nature,clear liquid,Drink water,agua
+1685,food,noun,concept,things we eat,Good food,comida
+1686,money,noun,concept,medium of exchange,Save money,dinero
+1687,time,noun,concept,duration or moment,What time is it?,tiempo
+1688,friend,noun,person,person you like,Good friend,amigo
+1689,family,noun,concept,relatives,My family,familia
+1690,home,noun,place,where you live,Go home,casa
+1691,school,noun,place,institution for education,Go to school,escuela
+1692,house,noun,place,building for living,My house,casa
+1693,picture,noun,object,visual representation,Take a picture,foto
+1694,animal,noun,nature,living creature,Wild animal,animal
+1695,mother,noun,person,female parent,My mother,madre
+1696,father,noun,person,male parent,My father,padre
+1697,world,noun,place,the earth,Around the world,mundo
+1698,head,noun,body,top part of body,My head hurts,cabeza
+1699,hand,noun,body,end of arm,Raise your hand,mano
+1700,eyes,noun,body,organ of sight,Blue eyes,ojo
+1701,big,adjective,general,large in size,Big car,grande
+1702,small,adjective,general,little in size,Small dog,pequeño
+1703,hot,adjective,general,high temperature,Hot coffee,caliente
+1704,cold,adjective,general,low temperature,Cold water,frío
+1705,fast,adjective,general,quick in speed,Fast car,rápido
+1706,slow,adjective,general,not fast,Slow turtle,lento
+1707,easy,adjective,general,not difficult,Easy test,fácil
+1708,hard,adjective,general,difficult,Hard work,difícil
+1709,right,adjective,general,correct or opposite of left,You're right,correcto
+1710,left,adjective,general,opposite of right,Turn left,izquierda
+1711,high,adjective,general,tall or elevated,High mountain,alto
+1712,low,adjective,general,not high,Low price,bajo
+1713,long,adjective,general,extending far,Long road,largo
+1714,short,adjective,general,not long,Short story,corto
+1715,wide,adjective,general,broad,Wide street,ancho
+1716,narrow,adjective,general,not wide,Narrow path,estrecho
+1717,thick,adjective,general,not thin,Thick book,grueso
+1718,thin,adjective,general,not thick,Thin paper,delgado
+1719,heavy,adjective,general,having great weight,Heavy box,pesado
+1720,light,adjective,general,not heavy,Light feather,ligero
+1721,think,verb,action,to have opinion,I think so,pensar
+1722,help,verb,action,to assist,Help me please,ayudar
+1723,turn,verb,action,to move in circle,Turn left,girar
+1724,move,verb,action,to change position,Move the chair,mover
+1725,untell,verb,action,to communicate information,Tell me more,contar
+1726,set,verb,action,to put in position,Set the table,poner
+1727,want,verb,action,to desire,I want food,querer
+1728,play,verb,action,to engage in game,Play soccer,jugar
+1729,read,verb,action,to look at and understand,Read a book,leer
+1730,write,verb,action,to form letters,Write a letter,escribir
+1731,run,verb,action,to move quickly on foot,Run fast,correr
+1732,walk,verb,action,to move on foot,Walk slowly,caminar
+1733,eat,verb,action,to consume food,Eat dinner,comer
+1734,drink,verb,action,to consume liquid,Drink water,beber
+1735,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1736,wake,verb,action,to stop sleeping,Wake up early,despertar
+1737,sit,verb,action,to rest on bottom,Sit down,sentarse
+1738,stand,verb,action,to be upright,Stand still,pararse
+1739,jump,verb,action,to leap off ground,Jump high,saltar
+1740,fly,verb,action,to move through air,Birds fly,volar
+1741,book,noun,object,written work,Read a book,libro
+1742,car,noun,object,motor vehicle,Drive a car,coche
+1743,tree,noun,nature,tall plant,Tall tree,árbol
+1744,water,noun,nature,clear liquid,Drink water,agua
+1745,food,noun,concept,things we eat,Good food,comida
+1746,money,noun,concept,medium of exchange,Save money,dinero
+1747,time,noun,concept,duration or moment,What time is it?,tiempo
+1748,friend,noun,person,person you like,Good friend,amigo
+1749,family,noun,concept,relatives,My family,familia
+1750,homes,noun,place,where you live,Go home,casa
+1751,school,noun,place,institution for education,Go to school,escuela
+1752,house,noun,place,building for living,My house,casa
+1753,picture,noun,object,visual representation,Take a picture,foto
+1754,animal,noun,nature,living creature,Wild animal,animal
+1755,mother,noun,person,female parent,My mother,madre
+1756,father,noun,person,male parent,My father,padre
+1757,world,noun,place,the earth,Around the world,mundo
+1758,head,noun,body,top part of body,My head hurts,cabeza
+1759,hand,noun,body,end of arm,Raise your hand,mano
+1760,eye,noun,body,organ of sight,Blue eyes,ojo
+1761,big,adjective,general,large in size,Big car,grande
+1762,small,adjective,general,little in size,Small dog,pequeño
+1763,hot,adjective,general,high temperature,Hot coffee,caliente
+1764,cold,adjective,general,low temperature,Cold water,frío
+1765,fast,adjective,general,quick in speed,Fast car,rápido
+1766,slow,adjective,general,not fast,Slow turtle,lento
+1767,easy,adjective,general,not difficult,Easy test,fácil
+1768,hard,adjective,general,difficult,Hard work,difícil
+1769,right,adjective,general,correct or opposite of left,You're right,correcto
+1770,left,adjective,general,opposite of right,Turn left,izquierda
+1771,high,adjective,general,tall or elevated,High mountain,alto
+1772,low,adjective,general,not high,Low price,bajo
+1773,long,adjective,general,extending far,Long road,largo
+1774,short,adjective,general,not long,Short story,corto
+1775,wide,adjective,general,broad,Wide street,ancho
+1776,narrow,adjective,general,not wide,Narrow path,estrecho
+1777,thick,adjective,general,not thin,Thick book,grueso
+1778,thin,adjective,general,not thick,Thin paper,delgado
+1779,heavy,adjective,general,having great weight,Heavy box,pesado
+1780,light,adjective,general,not heavy,Light feather,ligero
+1781,think,verb,action,to have opinion,I think so,pensar
+1782,help,verb,action,to assist,Help me please,ayudar
+1783,turn,verb,action,to move in circle,Turn left,girar
+1784,move,verb,action,to change position,Move the chair,mover
+1785,tell,verb,action,to communicate information,Tell me more,contar
+1786,set,verb,action,to put in position,Set the table,poner
+1787,want,verb,action,to desire,I want food,querer
+1788,play,verb,action,to engage in game,Play soccer,jugar
+1789,read,verb,action,to look at and understand,Read a book,leer
+1790,write,verb,action,to form letters,Write a letter,escribir
+1791,run,verb,action,to move quickly on foot,Run fast,correr
+1792,walk,verb,action,to move on foot,Walk slowly,caminar
+1793,eat,verb,action,to consume food,Eat dinner,comer
+1794,drink,verb,action,to consume liquid,Drink water,beber
+1795,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1796,wake,verb,action,to stop sleeping,Wake up early,despertar
+1797,sit,verb,action,to rest on bottom,Sit down,sentarse
+1798,stand,verb,action,to be upright,Stand still,pararse
+1799,jump,verb,action,to leap off ground,Jump high,saltar
+1800,flying,verb,action,to move through air,Birds fly,volar
+1801,book,noun,object,written work,Read a book,libro
+1802,car,noun,object,motor vehicle,Drive a car,coche
+1803,tree,noun,nature,tall plant,Tall tree,árbol
+1804,water,noun,nature,clear liquid,Drink water,agua
+1805,food,noun,concept,things we eat,Good food,comida
+1806,money,noun,concept,medium of exchange,Save money,dinero
+1807,time,noun,concept,duration or moment,What time is it?,tiempo
+1808,friend,noun,person,person you like,Good friend,amigo
+1809,family,noun,concept,relatives,My family,familia
+1810,home,noun,place,where you live,Go home,casa
+1811,school,noun,place,institution for education,Go to school,escuela
+1812,house,noun,place,building for living,My house,casa
+1813,picture,noun,object,visual representation,Take a picture,foto
+1814,animal,noun,nature,living creature,Wild animal,animal
+1815,mother,noun,person,female parent,My mother,madre
+1816,father,noun,person,male parent,My father,padre
+1817,world,noun,place,the earth,Around the world,mundo
+1818,head,noun,body,top part of body,My head hurts,cabeza
+1819,hand,noun,body,end of arm,Raise your hand,mano
+1820,eye,noun,body,organ of sight,Blue eyes,ojo
+1821,big,adjective,general,large in size,Big car,grande
+1822,small,adjective,general,little in size,Small dog,pequeño
+1823,hot,adjective,general,high temperature,Hot coffee,caliente
+1824,cold,adjective,general,low temperature,Cold water,frío
+1825,fast,adjective,general,quick in speed,Fast car,rápido
+1826,slow,adjective,general,not fast,Slow turtle,lento
+1827,easy,adjective,general,not difficult,Easy test,fácil
+1828,hard,adjective,general,difficult,Hard work,difícil
+1829,right,adjective,general,correct or opposite of left,You're right,correcto
+1830,left,adjective,general,opposite of right,Turn left,izquierda
+1831,high,adjective,general,tall or elevated,High mountain,alto
+1832,low,adjective,general,not high,Low price,bajo
+1833,long,adjective,general,extending far,Long road,largo
+1834,short,adjective,general,not long,Short story,corto
+1835,wide,adjective,general,broad,Wide street,ancho
+1836,narrow,adjective,general,not wide,Narrow path,estrecho
+1837,thick,adjective,general,not thin,Thick book,grueso
+1838,thin,adjective,general,not thick,Thin paper,delgado
+1839,heavy,adjective,general,having great weight,Heavy box,pesado
+1840,light,adjective,general,not heavy,Light feather,ligero
+1841,think,verb,action,to have opinion,I think so,pensar
+1842,help,verb,action,to assist,Help me please,ayudar
+1843,turn,verb,action,to move in circle,Turn left,girar
+1844,move,verb,action,to change position,Move the chair,mover
+1845,tell,verb,action,to communicate information,Tell me more,contar
+1846,set,verb,action,to put in position,Set the table,poner
+1847,want,verb,action,to desire,I want food,querer
+1848,play,verb,action,to engage in game,Play soccer,jugar
+1849,read,verb,action,to look at and understand,Read a book,leer
+1850,writeing,verb,action,to form letters,Write a letter,escribir
+1851,run,verb,action,to move quickly on foot,Run fast,correr
+1852,walk,verb,action,to move on foot,Walk slowly,caminar
+1853,eat,verb,action,to consume food,Eat dinner,comer
+1854,drink,verb,action,to consume liquid,Drink water,beber
+1855,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1856,wake,verb,action,to stop sleeping,Wake up early,despertar
+1857,sit,verb,action,to rest on bottom,Sit down,sentarse
+1858,stand,verb,action,to be upright,Stand still,pararse
+1859,jump,verb,action,to leap off ground,Jump high,saltar
+1860,fly,verb,action,to move through air,Birds fly,volar
+1861,book,noun,object,written work,Read a book,libro
+1862,car,noun,object,motor vehicle,Drive a car,coche
+1863,tree,noun,nature,tall plant,Tall tree,árbol
+1864,water,noun,nature,clear liquid,Drink water,agua
+1865,food,noun,concept,things we eat,Good food,comida
+1866,money,noun,concept,medium of exchange,Save money,dinero
+1867,time,noun,concept,duration or moment,What time is it?,tiempo
+1868,friend,noun,person,person you like,Good friend,amigo
+1869,family,noun,concept,relatives,My family,familia
+1870,home,noun,place,where you live,Go home,casa
+1871,school,noun,place,institution for education,Go to school,escuela
+1872,house,noun,place,building for living,My house,casa
+1873,picture,noun,object,visual representation,Take a picture,foto
+1874,animal,noun,nature,living creature,Wild animal,animal
+1875,unmother,noun,person,female parent,My mother,madre
+1876,father,noun,person,male parent,My father,padre
+1877,world,noun,place,the earth,Around the world,mundo
+1878,head,noun,body,top part of body,My head hurts,cabeza
+1879,hand,noun,body,end of arm,Raise your hand,mano
+1880,eye,noun,body,organ of sight,Blue eyes,ojo
+1881,big,adjective,general,large in size,Big car,grande
+1882,small,adjective,general,little in size,Small dog,pequeño
+1883,hot,adjective,general,high temperature,Hot coffee,caliente
+1884,cold,adjective,general,low temperature,Cold water,frío
+1885,fast,adjective,general,quick in speed,Fast car,rápido
+1886,slow,adjective,general,not fast,Slow turtle,lento
+1887,easy,adjective,general,not difficult,Easy test,fácil
+1888,hard,adjective,general,difficult,Hard work,difícil
+1889,right,adjective,general,correct or opposite of left,You're right,correcto
+1890,left,adjective,general,opposite of right,Turn left,izquierda
+1891,high,adjective,general,tall or elevated,High mountain,alto
+1892,low,adjective,general,not high,Low price,bajo
+1893,long,adjective,general,extending far,Long road,largo
+1894,short,adjective,general,not long,Short story,corto
+1895,wide,adjective,general,broad,Wide street,ancho
+1896,narrow,adjective,general,not wide,Narrow path,estrecho
+1897,thick,adjective,general,not thin,Thick book,grueso
+1898,thin,adjective,general,not thick,Thin paper,delgado
+1899,heavy,adjective,general,having great weight,Heavy box,pesado
+1900,lights,adjective,general,not heavy,Light feather,ligero
+1901,think,verb,action,to have opinion,I think so,pensar
+1902,help,verb,action,to assist,Help me please,ayudar
+1903,turn,verb,action,to move in circle,Turn left,girar
+1904,move,verb,action,to change position,Move the chair,mover
+1905,tell,verb,action,to communicate information,Tell me more,contar
+1906,set,verb,action,to put in position,Set the table,poner
+1907,want,verb,action,to desire,I want food,querer
+1908,play,verb,action,to engage in game,Play soccer,jugar
+1909,read,verb,action,to look at and understand,Read a book,leer
+1910,write,verb,action,to form letters,Write a letter,escribir
+1911,run,verb,action,to move quickly on foot,Run fast,correr
+1912,walk,verb,action,to move on foot,Walk slowly,caminar
+1913,eat,verb,action,to consume food,Eat dinner,comer
+1914,drink,verb,action,to consume liquid,Drink water,beber
+1915,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1916,wake,verb,action,to stop sleeping,Wake up early,despertar
+1917,sit,verb,action,to rest on bottom,Sit down,sentarse
+1918,stand,verb,action,to be upright,Stand still,pararse
+1919,jump,verb,action,to leap off ground,Jump high,saltar
+1920,fly,verb,action,to move through air,Birds fly,volar
+1921,book,noun,object,written work,Read a book,libro
+1922,car,noun,object,motor vehicle,Drive a car,coche
+1923,tree,noun,nature,tall plant,Tall tree,árbol
+1924,water,noun,nature,clear liquid,Drink water,agua
+1925,food,noun,concept,things we eat,Good food,comida
+1926,money,noun,concept,medium of exchange,Save money,dinero
+1927,time,noun,concept,duration or moment,What time is it?,tiempo
+1928,friend,noun,person,person you like,Good friend,amigo
+1929,family,noun,concept,relatives,My family,familia
+1930,home,noun,place,where you live,Go home,casa
+1931,school,noun,place,institution for education,Go to school,escuela
+1932,house,noun,place,building for living,My house,casa
+1933,picture,noun,object,visual representation,Take a picture,foto
+1934,animal,noun,nature,living creature,Wild animal,animal
+1935,mother,noun,person,female parent,My mother,madre
+1936,father,noun,person,male parent,My father,padre
+1937,world,noun,place,the earth,Around the world,mundo
+1938,head,noun,body,top part of body,My head hurts,cabeza
+1939,hand,noun,body,end of arm,Raise your hand,mano
+1940,eye,noun,body,organ of sight,Blue eyes,ojo
+1941,big,adjective,general,large in size,Big car,grande
+1942,small,adjective,general,little in size,Small dog,pequeño
+1943,hot,adjective,general,high temperature,Hot coffee,caliente
+1944,cold,adjective,general,low temperature,Cold water,frío
+1945,fast,adjective,general,quick in speed,Fast car,rápido
+1946,slow,adjective,general,not fast,Slow turtle,lento
+1947,easy,adjective,general,not difficult,Easy test,fácil
+1948,hard,adjective,general,difficult,Hard work,difícil
+1949,right,adjective,general,correct or opposite of left,You're right,correcto
+1950,lefts,adjective,general,opposite of right,Turn left,izquierda
+1951,high,adjective,general,tall or elevated,High mountain,alto
+1952,low,adjective,general,not high,Low price,bajo
+1953,long,adjective,general,extending far,Long road,largo
+1954,short,adjective,general,not long,Short story,corto
+1955,wide,adjective,general,broad,Wide street,ancho
+1956,narrow,adjective,general,not wide,Narrow path,estrecho
+1957,thick,adjective,general,not thin,Thick book,grueso
+1958,thin,adjective,general,not thick,Thin paper,delgado
+1959,heavy,adjective,general,having great weight,Heavy box,pesado
+1960,light,adjective,general,not heavy,Light feather,ligero
+1961,think,verb,action,to have opinion,I think so,pensar
+1962,help,verb,action,to assist,Help me please,ayudar
+1963,turn,verb,action,to move in circle,Turn left,girar
+1964,move,verb,action,to change position,Move the chair,mover
+1965,tell,verb,action,to communicate information,Tell me more,contar
+1966,set,verb,action,to put in position,Set the table,poner
+1967,want,verb,action,to desire,I want food,querer
+1968,play,verb,action,to engage in game,Play soccer,jugar
+1969,read,verb,action,to look at and understand,Read a book,leer
+1970,write,verb,action,to form letters,Write a letter,escribir
+1971,run,verb,action,to move quickly on foot,Run fast,correr
+1972,walk,verb,action,to move on foot,Walk slowly,caminar
+1973,eat,verb,action,to consume food,Eat dinner,comer
+1974,drink,verb,action,to consume liquid,Drink water,beber
+1975,sleep,verb,action,to rest in unconscious state,Sleep well,dormir
+1976,wake,verb,action,to stop sleeping,Wake up early,despertar
+1977,sit,verb,action,to rest on bottom,Sit down,sentarse
+1978,stand,verb,action,to be upright,Stand still,pararse
+1979,jump,verb,action,to leap off ground,Jump high,saltar
+1980,fly,verb,action,to move through air,Birds fly,volar
+1981,book,noun,object,written work,Read a book,libro
+1982,car,noun,object,motor vehicle,Drive a car,coche
+1983,tree,noun,nature,tall plant,Tall tree,árbol
+1984,water,noun,nature,clear liquid,Drink water,agua
+1985,food,noun,concept,things we eat,Good food,comida
+1986,money,noun,concept,medium of exchange,Save money,dinero
+1987,time,noun,concept,duration or moment,What time is it?,tiempo
+1988,friend,noun,person,person you like,Good friend,amigo
+1989,family,noun,concept,relatives,My family,familia
+1990,home,noun,place,where you live,Go home,casa
+1991,school,noun,place,institution for education,Go to school,escuela
+1992,house,noun,place,building for living,My house,casa
+1993,picture,noun,object,visual representation,Take a picture,foto
+1994,animal,noun,nature,living creature,Wild animal,animal
+1995,mother,noun,person,female parent,My mother,madre
+1996,father,noun,person,male parent,My father,padre
+1997,world,noun,place,the earth,Around the world,mundo
+1998,head,noun,body,top part of body,My head hurts,cabeza
+1999,hand,noun,body,end of arm,Raise your hand,mano
+2000,eyes,noun,body,organ of sight,Blue eyes,ojo

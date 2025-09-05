@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Master - Vocabulary Learning</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4F46E5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Word Master">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <h1>Word Master</h1>
+            <div class="tab-container">
+                <button class="tab-btn active" id="basicTab">Basic (0-8000)</button>
+                <button class="tab-btn" id="advancedTab">Advanced (8000-16000)</button>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </header>
+
+        <!-- Basic Word Selection Screen -->
+        <div id="basicWordSelection" class="screen active">
+            <div class="container">
+                <h2>Select words you don't know</h2>
+                <p class="subtitle">Tap on words you want to learn. Selected: <span id="basicSelectedCount">0</span>/100</p>
+                
+                <div class="word-grid" id="basicWordGrid">
+                    <!-- Words will be populated by JavaScript -->
+                </div>
+                
+                <button id="basicStartQuiz" class="btn btn-primary" disabled>
+                    Start Quiz (<span id="basicQuizCount">0</span> words)
+                </button>
+            </div>
+        </div>
+
+        <!-- Advanced Word Selection Screen -->
+        <div id="advancedWordSelection" class="screen">
+            <div class="container">
+                <h2>Select advanced words you don't know</h2>
+                <p class="subtitle">Tap on words you want to learn. Selected: <span id="advancedSelectedCount">0</span>/100</p>
+                
+                <div class="word-grid" id="advancedWordGrid">
+                    <!-- Words will be populated by JavaScript -->
+                </div>
+                
+                <button id="advancedStartQuiz" class="btn btn-primary" disabled>
+                    Start Quiz (<span id="advancedQuizCount">0</span> words)
+                </button>
+            </div>
+        </div>
+
+        <!-- Basic Quiz Screen -->
+        <div id="basicQuizScreen" class="screen">
+            <div class="container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        Question <span id="basicCurrentQuestion">1</span> of <span id="basicTotalQuestions">10</span>
+                    </div>
+                    <div class="quiz-score">
+                        Score: <span id="basicScore">0</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <h3 id="basicQuestionWord">Word</h3>
+                    <p class="question-type" id="basicQuestionType">Definition</p>
+                </div>
+
+                <div class="options" id="basicOptions">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+
+                <div class="quiz-actions">
+                    <button id="basicNextQuestion" class="btn btn-secondary" disabled>Next Question</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Quiz Screen -->
+        <div id="advancedQuizScreen" class="screen">
+            <div class="container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        Question <span id="advancedCurrentQuestion">1</span> of <span id="advancedTotalQuestions">10</span>
+                    </div>
+                    <div class="quiz-score">
+                        Score: <span id="advancedScore">0</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <h3 id="advancedQuestionWord">Word</h3>
+                    <p class="question-type" id="advancedQuestionType">Definition</p>
+                </div>
+
+                <div class="options" id="advancedOptions">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+
+                <div class="quiz-actions">
+                    <button id="advancedNextQuestion" class="btn btn-secondary" disabled>Next Question</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Basic Results Screen -->
+        <div id="basicResultsScreen" class="screen">
+            <div class="container">
+                <div class="results-card">
+                    <h2>Quiz Complete!</h2>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="basicFinalScore">0</span>%
+                        </div>
+                        <p id="basicScoreMessage">Great job!</p>
+                    </div>
+                    
+                    <div class="results-details">
+                        <div class="result-item">
+                            <span class="label">Correct:</span>
+                            <span id="basicCorrectAnswers">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Total:</span>
+                            <span id="basicTotalAnswers">0</span>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button id="basicRetakeQuiz" class="btn btn-secondary">Retake Quiz</button>
+                        <button id="basicNewWords" class="btn btn-primary">Learn New Words</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Results Screen -->
+        <div id="advancedResultsScreen" class="screen">
+            <div class="container">
+                <div class="results-card">
+                    <h2>Advanced Quiz Complete!</h2>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="advancedFinalScore">0</span>%
+                        </div>
+                        <p id="advancedScoreMessage">Excellent work!</p>
+                    </div>
+                    
+                    <div class="results-details">
+                        <div class="result-item">
+                            <span class="label">Correct:</span>
+                            <span id="advancedCorrectAnswers">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="label">Total:</span>
+                            <span id="advancedTotalAnswers">0</span>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button id="advancedRetakeQuiz" class="btn btn-secondary">Retake Quiz</button>
+                        <button id="advancedNewWords" class="btn btn-primary">Learn New Words</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
